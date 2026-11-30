@@ -80,14 +80,14 @@ ROLE_PATTERN = re.compile(
     r"propulsion engineer|structures engineer|fluids? engineer|vehicle integration engineer|cad (?:engineer|designer)|structural engineer)\b", re.IGNORECASE
 )
 NON_ENGINEERING = re.compile(
-    r"\b(technician|trainee|coordinator|assembler|instructor|technical trainer|leadership|inspector|planner|temporary|intern(?:ship)?|co[ -]?op|apprentice|contractor|"
+    r"\b(technician|trainee|coordinator|assembler|instructor|technical trainer|leadership|inspector|planner|buyer|temporary|intern(?:ship)?|co[ -]?op|apprentice|contractor|"
     r"recruiter|technologist|research scientist|designer,? ux|product manager|"
     r"software engineer|firmware engineer|front[ -]?end|back[ -]?end|"
     r"data engineer|machine learning engineer|sales engineer|"
     r"robotics tech|mechatronics tech|engineering manager|program manager|project manager|director|"
     r"vice president|head of|chief of|operations manager)\b", re.IGNORECASE
 )
-SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|supervisor|director|architect|expert|head of)\b", re.IGNORECASE)
+SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|supervisor|director|architect|expert|head of|engineer iv|engineer 4|level iv)\b", re.IGNORECASE)
 ENTRY = re.compile(r"\b(new grad(?:uate)?|graduate|entry.level|early.career|junior|associate|engineer i\b|engineer 1\b)\b", re.IGNORECASE)
 EXP = re.compile(r"(?<!\d)(\d{1,2})\s*(?:\+|[-–—]\s*(\d{1,2})|\s+to\s+(\d{1,2}))?\s*(?:years?|yrs?)\s+(?:of\s+)?(?:(?:[A-Za-z][A-Za-z/’\x27-]*\s+){0,15})?experience\b", re.IGNORECASE)
 EXP_BEFORE = re.compile(r"\b(?:minimum(?: of)?|at least|require[ds]?|have|possess|with)\s+(\d{1,2})\+?\s*(?:years?|yrs?)\b", re.IGNORECASE)
@@ -119,6 +119,7 @@ def required_experience_years(description):
     # Only explicit 'years of experience' or 'minimum X years' phrases;
     # does not mistake 'founded 5 years ago' for a requirement.
     text = re.sub(r'(\b\d{1,2}\+?\s*years)(?=[A-Za-z])', r'\1 ', description[:25000], flags=re.I)
+    text = re.sub(r"\b(years?|yrs?)[’'](?=\s)", r"\1", text, flags=re.I)
     word_years = dict(zip(('one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'), range(1, 11)))
     text = re.sub(r'\b(one|two|three|four|five|six|seven|eight|nine|ten)(?=\s+(?:(?:or more|to \w+)\s+)?years?\b)', lambda m: str(word_years[m.group(1).lower()]), text, flags=re.I)
     text = re.sub(r'\b(\d{1,2})\s+or more\s+(years?)\b', r'\1+ \2', text, flags=re.I)
@@ -132,7 +133,7 @@ def required_experience_years(description):
         text=text[:(required_section.end() if required_section else 0)+preferred_section.start()]
     minima = [int(m.group(1)) for pattern in (EXP, EXP_BEFORE) for m in pattern.finditer(text)]
     minima += [int(m.group(1)) for m in re.finditer(
-        r'(?<!\d)(\d{1,2})\+?\s+years?\s+(?:as|in|of professional|of hands.on|of working|of relevant|of related|designing|building|developing|working|leading|managing|taking)\b', text, re.I)]
+        r'(?<!\d)(\d{1,2})\+?\s+years?\s+(?:as|in|of professional|of hands.on|of working|of relevant|of related|designing|building|developing|working|leading|managing|taking|connecting|integrating|programming)\b', text, re.I)]
     minima += [int(m.group(1)) for m in re.finditer(r'(?<!\d)(\d{1,2})\s+or more\s+years?\s+(?:of\s+)?(?:[\w/-]+\s+){0,5}experience\b', text, re.I)]
     minima += [int(m.group(1)) for m in re.finditer(r"bachelor.{0,40}?related work experience of\s+(\d+)", description, re.I)]
     # Explicit degree-route shorthand still defines the bachelor minimum,
@@ -141,6 +142,7 @@ def required_experience_years(description):
     minima += [int(m.group(1)) for m in re.finditer(r'(\d{1,2})\s+years?\s+of\s+progressive,?\s+post[- ]baccalaureate\s+experience', text, re.I)]
     if required_section:
         minima += [int(m.group(1)) for m in re.finditer(r'(?<!\d)(\d{1,2})\+\s+years?\s+of\b',text[required_section.end():],re.I)]
+    minima += [int(m.group(1)) for m in re.finditer(r'experience[^.]{0,120}?\((\d{1,2})\+?\s+years?\)', text, re.I)]
     return max(minima, default=0)
 
 def experience_fit(title, description):
@@ -178,7 +180,7 @@ def exclusion_reasons(job):
     reasons = []
     if re.search(r'\bwinter\s+2027\b',title,re.I):
         reasons.append('Winter 2027 start conflicts with May 2027 graduation')
-    if re.search(r'positions? typically last.{0,30}(?:twelve|12) weeks|(?:temporary|fixed.term).{0,20}(?:position|role)',desc,re.I):
+    if re.search(r'positions?(?: at [A-Za-z ]{1,40})? typically last.{0,30}(?:twelve|12) weeks|(?:temporary|fixed.term).{0,20}(?:position|role)',desc,re.I):
         reasons.append('Temporary program, not permanent full-time employment')
     license_core=re.split(r'\b(?:preferred qualifications|preferred skills|nice.to.have)\b',desc,flags=re.I)[0]
     required_license=re.search(r'\blicensed (?:structural|professional) engineer\b',license_core,re.I)
@@ -198,6 +200,9 @@ def exclusion_reasons(job):
         reasons.append('Required work location outside Bay Area / Greater LA / Seattle: '+explicit_work.group(1).strip())
     if not ROLE_PATTERN.search(title) or NON_ENGINEERING.search(title):
         reasons.append("Outside full-time physical engineering scope")
+    role_name = re.escape(title.split(',')[0].strip())
+    if re.search(r'\b(?:the|a|an)\s+(?:senior|staff|principal)\s+' + role_name + r'\b', desc, re.I):
+        reasons.append('Senior role explicitly designated in full description')
     if SENIOR.search(title):
         reasons.append("Senior/staff/lead title")
     if re.search(r'\b(?:future opportunities|talent community)\b', title, re.I):
@@ -214,6 +219,8 @@ def exclusion_reasons(job):
         reasons.append("Not full-time permanent employment")
     # For Greenhouse with no structured employment type, reject explicit
     # internship or temporary wording in the title; full-time is unverified.
+    if re.search(r"\bQualifications:?\s+Master[’']?s degree\b", license_core, re.I) and not re.search(r"\bbachelor|master.{0,100}or equivalent (?:work )?experience|equivalent (?:work )?experience", license_core, re.I):
+        reasons.append('Required graduate degree; no bachelor route stated')
     minimum = required_experience_years(desc)
     if minimum > 3:
         reasons.append(f"Requires {minimum}+ years; maximum required experience is 3")
@@ -351,7 +358,7 @@ def stable_external_id(src, url):
             return segments[idx]
     return segments[-1]
 
-def fetch_source(src):
+def _fetch_source(src):
     p=src["provider"]
     if p in ('apple_api','microsoft_eightfold','google_sitemap','tesla_api'):
         getter={'apple_api':fetch_apple,'microsoft_eightfold':fetch_microsoft,
@@ -406,6 +413,22 @@ def fetch_source(src):
     elif p=='lever': url=f"https://api.lever.co/v0/postings/{slug}?mode=json"
     else: raise ValueError('Unsupported provider: '+p)
     return parse_board(src,_download(url))
+
+def fetch_source(src):
+    rows = _fetch_source(src)
+    # Preserve verified exact-role exclusions supplied by the tracker, even
+    # when a future broad title/score pass would otherwise include them.
+    excluded = src.get('excluded_job_ids', {})
+    if excluded:
+        retained = []
+        for job in rows:
+            reason = excluded.get(job.get('id'))
+            if reason:
+                rows.record_exclusion(job, [reason])
+            else:
+                retained.append(job)
+        rows[:] = retained
+    return rows
 
 def meets_fit_floor(job):
     """Apply the same floor to fresh jobs and retained failed-source records."""

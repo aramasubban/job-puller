@@ -70,6 +70,13 @@ def candidate_score(job, description, baseline, profile_path):
         score=min(score,74);gaps.append('Specialist IC-package thermal characterization depth not established')
     if has(r'PCBA|electronics|electronic',title) and has(r'SMT|reflow|conformal coating|underfill|electronic assembly',core):
         score=min(score,74);gaps.append('Specialist electronics assembly/process depth not established')
+    # Full core requirements distinguish industrial PLC ownership from ROS or
+    # fixture integration, and UI testing from physical hardware validation.
+    if has(r'\b(?:UX|UI)\s+Test Engineer\b', title):
+        score=min(score,39);gaps.append('Software UI/UX testing, outside physical engineering scope')
+    if (has(r'controls?|automation', title) and not has(r'PLC',p['tools']['supported'])
+            and has(r'PLC.{0,30}programming|(?:proficiency|proficient|strong|hands.on).{0,90}PLC|programmable logic controllers',core)):
+        score=min(score,49);gaps.append('Required industrial PLC programming and electrical controls ownership not demonstrated')
     tier='Strong evidence fit' if score>=85 else 'Good evidence fit' if score>=75 else 'Review / stretch' if score>=50 else 'Low fit / eligibility gap'
     components={'domain':domain,'duties':duties,'tools':tools,'experience':experience}
     evidence=[]
