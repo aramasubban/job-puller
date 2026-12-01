@@ -28,3 +28,26 @@ class ExpandedSearch(unittest.TestCase):
   self.assertEqual(puller.required_experience_years(text),1)
  def test_safety_compliance_not_manufacturing_engineering(self):
   self.assertTrue(puller.exclusion_reasons(dict(title='Safety Specialist, Amazon Manufacturing Services',company='Example',location='Seattle, WA',description='Conduct OSHA safety audits and environmental compliance.')))
+
+ def clearance_score(self,qualifications):
+  p={'version':'test-clearance','active_clearance':False,'domains':[{'pattern':'Mechanical','points':22,'evidence':'Design'}],'duties':[{'pattern':'mechanical','evidence':'Mechanical'},{'pattern':'fixtures','evidence':'Fixtures'},{'pattern':'prototyping','evidence':'Prototypes'}],'tools':{'supported':'CAD','not_demonstrated':'Verilog'}}
+  with tempfile.NamedTemporaryFile(mode='w',suffix='.json',delete=False) as f:json.dump(p,f);name=f.name
+  try:return candidate_score({'title':'Mechanical Test Engineer'},'Responsibilities mechanical design, fixtures and prototyping in CAD. Required Qualifications: '+qualifications,{'fit_score':90,'match_gaps':[]},name)['fit_score']
+  finally:os.unlink(name)
+ def test_current_active_ts_sci_is_hard_gate(self):
+  self.assertLess(self.clearance_score('Current, active TS/SCI US Government Security Clearance.'),50)
+ def test_currently_possesses_is_hard_gate(self):
+  self.assertLess(self.clearance_score('Currently possesses an active U.S. Secret security clearance.'),50)
+ def test_ability_to_obtain_is_not_current_clearance(self):
+  self.assertGreaterEqual(self.clearance_score('Eligible to obtain and maintain an active U.S. Secret security clearance.'),50)
+ def clearance_policy_score(self,qualifications):
+  p={'version':'test-policy','active_clearance':False,'domains':[{'pattern':'Mechanical','points':22,'evidence':'Mechanical hardware'}],'duties':[{'pattern':'mechanical','evidence':'Design'},{'pattern':'fixtures','evidence':'Fixtures'},{'pattern':'prototyping','evidence':'Prototypes'}],'tools':{'supported':'CAD|Python','not_demonstrated':'Verilog'}}
+  with tempfile.NamedTemporaryFile(mode='w',suffix='.json',delete=False) as f:json.dump(p,f);name=f.name
+  try:return candidate_score({'title':'Mechanical Engineer'},'Responsibilities mechanical design, fixtures and prototyping in CAD. '+qualifications,{'fit_score':90,'match_gaps':[]},name)
+  finally:os.unlink(name)
+ def test_current_active_clearance_is_hard_gate(self):
+  self.assertLess(self.clearance_policy_score('Required Qualifications: Current, active TS/SCI US Government Security Clearance. Preferred Qualifications: aerospace testing.')['fit_score'],50)
+ def test_currently_possesses_clearance_is_hard_gate(self):
+  self.assertLess(self.clearance_policy_score('Required Qualifications: Currently possesses and is able to maintain an active U.S. Secret security clearance. Preferred Qualifications: aerospace testing.')['fit_score'],50)
+ def test_obtainable_clearance_is_not_current_clearance(self):
+  self.assertGreaterEqual(self.clearance_policy_score('Required Qualifications: Eligible to obtain and maintain an active U.S. Secret security clearance. Preferred Qualifications: currently possesses clearance.')['fit_score'],50)

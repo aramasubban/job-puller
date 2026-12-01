@@ -88,6 +88,13 @@ def candidate_score(job, description, baseline, profile_path):
     required_core=re.split(r'preferred qualifications|preferred skills|nice.to.have',core,flags=re.I)[0]
     if p.get('active_clearance') is False and has(r'(?:must|shall|required to) (?:currently )?(?:have|hold|possess).{0,55}(?:active|current).{0,25}(?:clearance|TS/SCI)|(?:active|current).{0,25}(?:secret|TS/SCI|security) clearance (?:is )?required',required_core):
         score=min(score,29);gaps.append('Mandatory existing active clearance unavailable')
+    required_section=re.search(r'(?:basic|required|minimum) qualifications[: ]+(.+?)(?=preferred qualifications|pay and benefits|us salary range|$)',full,re.I)
+    clearance_text=required_section.group(1) if required_section else required_core
+    if p.get('active_clearance') is False:
+        for clause in re.finditer(r'current,?\s+active.{0,70}(?:clearance|TS/SCI)|currently\s+possess(?:es)?.{0,60}active.{0,50}clearance',clearance_text,re.I):
+            prefix=clearance_text[max(0,clause.start()-80):clause.start()]
+            if not has(r'obtain|eligible|ability|able to',prefix):
+                score=min(score,29);gaps.append('Mandatory existing active clearance unavailable')
     if p.get('earliest_start'):
         available=date.fromisoformat(p['earliest_start'])
         months={name.lower():i for i,name in enumerate(calendar.month_name) if name}
