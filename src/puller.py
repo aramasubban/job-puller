@@ -16,6 +16,7 @@ import json
 from pathlib import Path
 import re
 import sys
+import os
 import time
 from urllib.error import HTTPError, URLError
 from http.client import IncompleteRead
@@ -31,6 +32,8 @@ CONFIG = ROOT / "config" / "boards.json"
 JSON_OUT = ROOT / "data" / "jobs.json"
 CSV_OUT = ROOT / "data" / "jobs.csv"
 MIN_FIT_SCORE = 50
+MAX_REQUIRED_YEARS = int(os.environ.get("JOB_MAX_REQUIRED_YEARS", "3"))
+EXPANDED_SCOPE = os.environ.get("JOB_SEARCH_SCOPE") == "ca-seattle-nyc"
 USER_AGENT = "BayAreaEarlyCareerEngineeringJobs/1.0 (public job feeds; daily refresh)"
 
 # Whole-word and explicit locale matching: 'California', 'United States', and
@@ -52,14 +55,14 @@ BAY_AREA_PATTERNS = [
     r"\bhalf moon bay\b", r"\bpacifica\b", r"\beast palo alto\b",
 ]
 BAY_AREA = re.compile("|".join(BAY_AREA_PATTERNS), re.IGNORECASE)
-LA_CITIES = ["los angeles", "el segundo", "hawthorne", "torrance", "gardena", "redondo beach", "manhattan beach", "hermosa beach", "long beach", "carson", "inglewood", "culver city", "santa monica", "pasadena", "altadena", "burbank", "glendale", "sylmar", "chatsworth", "canoga park", "woodland hills", "northridge", "san fernando", "santa clarita", "valencia", "palmdale", "lancaster", "mojave", "costa mesa", "irvine", "tustin", "huntington beach", "newport beach", "santa ana", "anaheim", "fullerton", "orange county", "lake forest", "foothill ranch", "seal beach", "cypress", "brea", "thousand oaks", "simi valley", "camarillo", "oxnard", "ventura"]
+LA_CITIES = ["garden grove", "los angeles", "el segundo", "hawthorne", "torrance", "gardena", "redondo beach", "manhattan beach", "hermosa beach", "long beach", "carson", "inglewood", "culver city", "santa monica", "pasadena", "altadena", "burbank", "glendale", "sylmar", "chatsworth", "canoga park", "woodland hills", "northridge", "san fernando", "santa clarita", "valencia", "palmdale", "lancaster", "mojave", "costa mesa", "irvine", "tustin", "huntington beach", "newport beach", "santa ana", "anaheim", "fullerton", "orange county", "lake forest", "foothill ranch", "seal beach", "cypress", "brea", "thousand oaks", "simi valley", "camarillo", "oxnard", "ventura"]
 LA_PATTERNS = [r"\b"+re.escape(city)+r"\b" for city in LA_CITIES]
 GREATER_LA = re.compile("|".join(LA_PATTERNS), re.IGNORECASE)
 SEATTLE_CITIES = ["seattle", "bellevue", "redmond", "kirkland", "bothell", "woodinville", "everett", "lynnwood", "renton", "kent", "tukwila", "auburn", "bremerton", "issaquah", "sammamish", "mercer island", "mountlake terrace", "mukilteo", "federal way"]
 SEATTLE_PATTERNS = [r"\b"+re.escape(city)+r"\b" for city in SEATTLE_CITIES]
 GREATER_SEATTLE = re.compile("|".join(SEATTLE_PATTERNS), re.IGNORECASE)
 TARGET_AREA = re.compile("|".join(BAY_AREA_PATTERNS + LA_PATTERNS + SEATTLE_PATTERNS), re.IGNORECASE)
-def job_regions(location):
+def _legacy_job_regions(location):
     regions=[]
     for segment in re.split(r";|\n|\s/\s",location or ""):
         if re.search(r"\b(?:Costa Rica|New Jersey|New York|Virginia|Texas|Ohio|Massachusetts|Oregon|OR|NJ|NY|VA|TX|OH|MA)\b",segment,re.I):continue
@@ -67,6 +70,20 @@ def job_regions(location):
         if GREATER_LA.search(segment) and 'LA' not in regions:regions.append('LA')
         if GREATER_SEATTLE.search(segment) and 'Seattle' not in regions:regions.append('Seattle')
     return regions
+
+NYC_AREA = re.compile(r'\b(?:New York City|New York,? (?:NY|New York)|NY, New York|Brooklyn|Queens|Manhattan|Bronx|Staten Island|NYC)\b', re.I)
+CALIFORNIA_AREA = re.compile(r'\b(?:California|CA|San Diego|Carlsbad|Sacramento|Folsom|Santa Barbara|San Luis Obispo|San Bernardino|Riverside|Davis)\b', re.I)
+if EXPANDED_SCOPE:
+    TARGET_AREA = re.compile(TARGET_AREA.pattern + '|' + NYC_AREA.pattern + '|' + CALIFORNIA_AREA.pattern,re.I)
+def job_regions(location):
+    regions=_legacy_job_regions(location)
+    if EXPANDED_SCOPE:
+        for segment in re.split(r';|\n|\s/\s',location or ''):
+            if re.search(r'\b(?:Costa Rica|Canada|Toronto|Vancouver|Montreal|Kansas|New Jersey|Texas|Ohio|Massachusetts|Oregon|KS|NJ|TX|OH|MA)\b',segment,re.I):continue
+            if NYC_AREA.search(segment) and 'NYC' not in regions:regions.append('NYC')
+            if CALIFORNIA_AREA.search(segment) and not (BAY_AREA.search(segment) or GREATER_LA.search(segment)) and 'Other CA' not in regions:regions.append('Other CA')
+    return regions
+
 
 
 # Avoid software-only robotics positions: titles need a physical/hardware hook.
@@ -76,18 +93,18 @@ ROLE_PATTERN = re.compile(
     r"process engineer|production engineer|industrial engineer|equipment engineer|"
     r"hardware (?:design|test|development|integration|systems?)|"
     r"electromechanical|robotics? (?:engineer|hardware|integration)|"
-    r"automation engineer|battery engineer|supplier (?:development|industrialization) engineer|mechanism(?:s)? engineer|quality engineer|reliability engineer|test engineer|"
+    r"automation engineer|battery engineer|supplier (?:development|industrialization) engineer|validation engineer|systems engineer|integration engineer|product engineer|hardware engineer|mechanism(?:s)? engineer|quality engineer|reliability engineer|test engineer|"
     r"propulsion engineer|structures engineer|fluids? engineer|vehicle integration engineer|cad (?:engineer|designer)|structural engineer)\b", re.IGNORECASE
 )
 NON_ENGINEERING = re.compile(
-    r"\b(technician|trainee|coordinator|assembler|instructor|technical trainer|leadership|inspector|planner|buyer|temporary|intern(?:ship)?|co[ -]?op|apprentice|contractor|"
+    r"\b(technician|trainee|coordinator|assembler|instructor|technical trainer|leadership|inspector|planner|buyer|safety specialist|air quality engineer|environmental compliance|temporary|intern(?:ship)?|co[ -]?op|apprentice|contractor|"
     r"recruiter|technologist|research scientist|designer,? ux|product manager|"
     r"software engineer|firmware engineer|front[ -]?end|back[ -]?end|"
     r"data engineer|machine learning engineer|sales engineer|"
     r"robotics tech|mechatronics tech|engineering manager|program manager|project manager|director|"
     r"vice president|head of|chief of|operations manager)\b", re.IGNORECASE
 )
-SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|supervisor|director|architect|expert|head of|engineer iv|engineer 4|level iv)\b", re.IGNORECASE)
+SENIOR = re.compile(r"\b(senior|sr\.?|staff|principal|lead|manager|supervisor|director|architect|expert|head of|leader|engineer iv|engineer 4|level iv)\b", re.IGNORECASE)
 ENTRY = re.compile(r"\b(new grad(?:uate)?|graduate|entry.level|early.career|junior|associate|engineer i\b|engineer 1\b)\b", re.IGNORECASE)
 EXP = re.compile(r"(?<!\d)(\d{1,2})\s*(?:\+|[-–—]\s*(\d{1,2})|\s+to\s+(\d{1,2}))?\s*(?:years?|yrs?)\s+(?:of\s+)?(?:(?:[A-Za-z][A-Za-z/’\x27-]*\s+){0,15})?experience\b", re.IGNORECASE)
 EXP_BEFORE = re.compile(r"\b(?:minimum(?: of)?|at least|require[ds]?|have|possess|with)\s+(\d{1,2})\+?\s*(?:years?|yrs?)\b", re.IGNORECASE)
@@ -128,7 +145,7 @@ def required_experience_years(description):
     # Preferred/nice-to-have years are not a mandatory minimum. When a board
     # provides heading-style qualification sections, screen the required text.
     required_section = re.search(r'\b(?:basic|minimum|required) qualifications\b', text, re.I)
-    preferred_section = re.search(r'\b(?:preferred|nice[- ]to[- ]have|bonus)\s+(?:qualifications|requirements|experience)\b', text[required_section.end() if required_section else 0:], re.I)
+    preferred_section = re.search(r'\b(?:preferred\s+(?:qualifications|requirements|experience|skills)|nice[- ]to[- ]have(?:\s+(?:qualifications|requirements|experience))?|bonus(?:\s+(?:points|qualifications))?|what will set you apart|what makes you stand out)\b', text[required_section.end() if required_section else 0:], re.I)
     if preferred_section:
         text=text[:(required_section.end() if required_section else 0)+preferred_section.start()]
     minima = [int(m.group(1)) for pattern in (EXP, EXP_BEFORE) for m in pattern.finditer(text)]
@@ -147,8 +164,10 @@ def required_experience_years(description):
 
 def experience_fit(title, description):
     minimum = required_experience_years(description)
-    if minimum > 3:
+    if minimum > MAX_REQUIRED_YEARS:
         return "EXCLUDE"
+    if minimum and MAX_REQUIRED_YEARS > 3:
+        return f"{minimum}+ years requested — review experience stretch"
     if ENTRY.search(title):
         return "New grad / early career" if not minimum else "0–3 years specified"
     if minimum:
@@ -222,8 +241,8 @@ def exclusion_reasons(job):
     if re.search(r"\bQualifications:?\s+Master[’']?s degree\b", license_core, re.I) and not re.search(r"\bbachelor|master.{0,100}or equivalent (?:work )?experience|equivalent (?:work )?experience", license_core, re.I):
         reasons.append('Required graduate degree; no bachelor route stated')
     minimum = required_experience_years(desc)
-    if minimum > 3:
-        reasons.append(f"Requires {minimum}+ years; maximum required experience is 3")
+    if minimum > MAX_REQUIRED_YEARS:
+        reasons.append(f"Requires {minimum}+ years; maximum required experience is {MAX_REQUIRED_YEARS}")
     return reasons
 
 def qualifies(job):
@@ -501,7 +520,7 @@ def run():
         "source_status": sorted(source_status,key=lambda x:x["company"]),
         "salary_target_usd": 140000,
         "minimum_fit_score": MIN_FIT_SCORE,
-        "regions": ["Bay Area", "LA", "Seattle"],
+        "regions": ["Bay Area", "LA", "Seattle"] + (["Other CA", "NYC"] if EXPANDED_SCOPE else []),
         "filtered_out_job_ids": sorted(filtered_out),
         "excluded_roles": sorted(excluded_roles, key=lambda j: (j['company'], j['title'], j['id'])),
         "jobs": sorted(found.values(), key=lambda j: (j["company"].lower(), j["title"].lower(), j["id"])),

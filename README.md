@@ -72,3 +72,18 @@ make a job new or reset its first-seen date.
 Tesla uses its public inventory plus full job-detail API, bounded to 150
 relevant details and honestly marked partial; detail failures cannot imply
 closure. Search-index-only roles are leads, never verified open jobs.
+
+## Expanded search mode
+
+The collector supports an optional broader physical-engineering search across all
+California, Greater Seattle and New York City. Select it with
+`JOB_SEARCH_SCOPE=ca-seattle-nyc` and set `JOB_MAX_REQUIRED_YEARS=5` to retain
+four-to-five-year individual-contributor stretches. Without these settings the
+legacy geography and three-year limit remain available.
+
+A private evidence profile can set `max_required_years`, `earliest_start`,
+`general_engineering_years` and `active_clearance`. Experience stretches receive
+explicit gaps and bounded scores; preferred qualifications stay distinct from
+minimum requirements. Never infer specialist tenure or clearance credentials.
+Public HTML sources may specify verified `job_urls` for full-description checks
+when the career index cannot expose links. These remain bounded partial scans.
