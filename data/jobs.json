@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:45:58+00:00",
+  "generated_at": "2026-12-03T16:39:54+00:00",
   "sources_checked": [
     "apple_api:apple",
     "ashby:1x",
@@ -64,14 +64,14 @@
     "greenhouse:waymo",
     "lever:dexterity",
     "lever:zoox",
-    "official_html:antora",
-    "workday:adobe",
-    "workday:intel",
-    "workday:nvidia"
+    "official_html:antora"
   ],
   "sources_failed": [
     "greenhouse:pebblelife",
-    "microsoft_eightfold:microsoft"
+    "microsoft_eightfold:microsoft",
+    "workday:adobe",
+    "workday:intel",
+    "workday:nvidia"
   ],
   "source_status": [
     {
@@ -85,8 +85,9 @@
     {
       "source": "workday:adobe",
       "company": "Adobe",
-      "state": "OK — partial",
+      "state": "ERROR",
       "matching": 0,
+      "error": "HTTP Error 429: Too Many Requests",
       "company_context": "",
       "careers_url": "https://careers.adobe.com/"
     },
@@ -118,7 +119,7 @@
       "source": "greenhouse:andurilindustries",
       "company": "Anduril",
       "state": "OK",
-      "matching": 22,
+      "matching": 26,
       "company_context": "Costa Mesa defense hardware; mechanical design, manufacturing automation and test. Review posting-specific export/clearance requirements separately.",
       "careers_url": "https://job-boards.greenhouse.io/andurilindustries"
     },
@@ -198,7 +199,7 @@
       "source": "greenhouse:castelioncorporation",
       "company": "Castelion",
       "state": "OK",
-      "matching": 17,
+      "matching": 16,
       "company_context": "Torrance flight hardware, composites, manufacturing equipment and hardware testing. Review posting-specific export/clearance requirements separately.",
       "careers_url": "https://job-boards.greenhouse.io/castelioncorporation"
     },
@@ -381,8 +382,9 @@
     {
       "source": "workday:intel",
       "company": "Intel",
-      "state": "OK — partial",
+      "state": "ERROR",
       "matching": 0,
+      "error": "HTTP Error 429: Too Many Requests",
       "company_context": "",
       "careers_url": "https://jobs.intel.com/"
     },
@@ -430,8 +432,9 @@
     {
       "source": "workday:nvidia",
       "company": "NVIDIA",
-      "state": "OK — partial",
-      "matching": 1,
+      "state": "ERROR",
+      "matching": 0,
+      "error": "HTTP Error 429: Too Many Requests",
       "company_context": "",
       "careers_url": "https://www.nvidia.com/en-us/about-nvidia/careers/"
     },
@@ -439,7 +442,7 @@
       "source": "greenhouse:nerostechnologies",
       "company": "Neros",
       "state": "OK",
-      "matching": 5,
+      "matching": 4,
       "company_context": "Torrance drones; mechatronics, manufacturing design and electromechanical assembly. Review posting-specific export/clearance requirements separately.",
       "careers_url": "https://job-boards.greenhouse.io/nerostechnologies"
     },
@@ -544,7 +547,7 @@
       "source": "greenhouse:spacex",
       "company": "SpaceX",
       "state": "OK",
-      "matching": 59,
+      "matching": 58,
       "company_context": "Rocket and spacecraft design, tooling, manufacturing equipment and test; Hawthorne. Review posting-specific export/clearance requirements separately.",
       "careers_url": "https://job-boards.greenhouse.io/spacex"
     },
@@ -636,27 +639,32 @@
     "LA"
   ],
   "filtered_out_job_ids": [
-    "apple_api:apple:200598796",
-    "apple_api:apple:200678766",
     "apple_api:apple:200688780",
     "apple_api:apple:200689200",
     "apple_api:apple:200689625",
     "apple_api:apple:200690861",
     "apple_api:apple:200692673",
     "apple_api:apple:200692706",
-    "apple_api:apple:200692936",
     "apple_api:apple:200693486",
     "apple_api:apple:200693592",
-    "apple_api:apple:200694679",
-    "apple_api:apple:200694768",
-    "apple_api:apple:200694784",
-    "apple_api:apple:200696302",
+    "apple_api:apple:200694361",
+    "apple_api:apple:200694956",
+    "apple_api:apple:200695214",
+    "apple_api:apple:200696178",
+    "apple_api:apple:200696197",
+    "apple_api:apple:200696208",
+    "apple_api:apple:200696232",
+    "apple_api:apple:200696240",
+    "apple_api:apple:200696250",
     "apple_api:apple:200696305",
     "apple_api:apple:200696388",
     "apple_api:apple:200696547",
     "apple_api:apple:200697118",
     "apple_api:apple:200697119",
     "apple_api:apple:200697159",
+    "apple_api:apple:200697387",
+    "apple_api:apple:200697396",
+    "apple_api:apple:200697563",
     "ashby:1x:8f3df9dd-fe29-4eb7-9aa0-8d1e9ccb5aad",
     "ashby:american-turbines:c789eac8-a3f0-4ef5-9b55-359a4f383b58",
     "ashby:apex-technology-inc:1ae71f43-31eb-471a-a40e-5f4c48f05ded",
@@ -702,7 +710,6 @@
     "ashby:specter:4849bffc-5399-4fcb-83c6-ac805656b7a7",
     "ashby:specter:5442f447-03cc-4734-b9c1-b6723aa818c8",
     "ashby:specter:9ed686f2-1948-4ca8-bc89-8ac11085e5a8",
-    "ashby:specter:a22f7144-f49a-453e-b291-af752e1f9198",
     "ashby:specter:ab171ab2-8811-4fef-8d63-b3e2e6bb2703",
     "ashby:specter:dab4adfc-971b-4f8e-b0c8-f36ed9df75f9",
     "ashby:westmag:a276f437-4c6e-4bac-b7ac-9f4af09c2649",
@@ -748,6 +755,7 @@
     "greenhouse:andurilindustries:5260717007",
     "greenhouse:andurilindustries:5261730007",
     "greenhouse:andurilindustries:5266291007",
+    "greenhouse:andurilindustries:5271320007",
     "greenhouse:andurilindustries:5280959007",
     "greenhouse:andurilindustries:5284718007",
     "greenhouse:andurilindustries:5285545007",
@@ -758,6 +766,7 @@
     "greenhouse:andurilindustries:5295265007",
     "greenhouse:andurilindustries:5297111007",
     "greenhouse:andurilindustries:5303868007",
+    "greenhouse:andurilindustries:5312937007",
     "greenhouse:astranis:4005511006",
     "greenhouse:astranis:4017308006",
     "greenhouse:astranis:4299740006",
@@ -784,6 +793,7 @@
     "greenhouse:castelioncorporation:4485414009",
     "greenhouse:castelioncorporation:4502711009",
     "greenhouse:doordashusa:8082005",
+    "greenhouse:doordashusa:8433824",
     "greenhouse:epirus:5633523004",
     "greenhouse:epirus:5633561004",
     "greenhouse:figureai:4613433006",
@@ -806,13 +816,11 @@
     "greenhouse:k2spacecorporation:5386564008",
     "greenhouse:k2spacecorporation:5389922008",
     "greenhouse:k2spacecorporation:5424249008",
-    "greenhouse:lucidmotors:5213971007",
     "greenhouse:lucidmotors:5242818007",
     "greenhouse:lucidmotors:5277807007",
     "greenhouse:machindustries:4416961009",
     "greenhouse:machindustries:4507074009",
     "greenhouse:nerostechnologies:4941340007",
-    "greenhouse:nerostechnologies:5188929007",
     "greenhouse:nerostechnologies:5258875007",
     "greenhouse:redwoodmaterials:6223627004",
     "greenhouse:relativity:8639531002",
@@ -823,6 +831,7 @@
     "greenhouse:relativity:8957606002",
     "greenhouse:relativity:8957609002",
     "greenhouse:rocketlab:6765878003",
+    "greenhouse:rocketlab:7813153003",
     "greenhouse:rocketlab:8056192003",
     "greenhouse:rocketlab:8165888003",
     "greenhouse:rocketlab:8209718003",
@@ -886,6 +895,7 @@
     "greenhouse:spacex:8959035002",
     "greenhouse:spacex:8961642002",
     "greenhouse:spacex:8961646002",
+    "greenhouse:spacex:8969339002",
     "greenhouse:trueanomalyinc:5098194007",
     "greenhouse:trueanomalyinc:5104248007",
     "greenhouse:trueanomalyinc:5138491007",
@@ -912,8 +922,7 @@
     "greenhouse:vast:4732943006",
     "lever:zoox:1825c7df-ea96-4a2d-b57b-609a61300382",
     "lever:zoox:cc60a930-5343-4e56-8e13-b7bce71e9945",
-    "lever:zoox:f10acec0-4887-4e3b-b6dc-2fd351ae2ca5",
-    "workday:nvidia:Product-Quality-Engineer_JR2026870"
+    "lever:zoox:f10acec0-4887-4e3b-b6dc-2fd351ae2ca5"
   ],
   "jobs": [
     {
@@ -946,7 +955,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:1x:0eb854f8-97f7-43a0-8818-f138178586f8",
@@ -978,7 +987,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:1x:d6c59043-7a78-48ba-8f35-6d47b987a871",
@@ -1010,7 +1019,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:1x:3398e992-b02a-4d39-aabe-f4ac2bb6591d",
@@ -1042,7 +1051,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:1x:ad316a76-6d96-40fb-8b3f-47a44aada5c2",
@@ -1074,7 +1083,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:1x:1fc6f14f-2ecc-4ceb-a988-5d5f7ca041d1",
@@ -1106,7 +1115,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:1x:73739950-4a8b-49b5-9f9f-3ccc17882098",
@@ -1138,7 +1147,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:1x:1932c050-c00f-434a-85a4-3076ec613ac4",
@@ -1170,7 +1179,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:american-turbines:a0292f18-bb53-47cd-b97f-389fea5c0936",
@@ -1202,7 +1211,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:american-turbines:5461d41a-41a0-4cf9-bc4b-1e3285473784",
@@ -1234,7 +1243,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5258587007",
@@ -1264,7 +1273,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5234512007",
@@ -1296,7 +1305,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5200146007",
@@ -1328,7 +1337,71 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5308852007",
+      "company": "Anduril",
+      "title": "Electromechanical Engineer, Aircraft",
+      "category": "Robotics / mechatronics",
+      "location": "Costa Mesa, California, United States",
+      "workstyle": "Unknown",
+      "employment": "Unspecified",
+      "experience_fit": "Experience not stated — review",
+      "salary": "$101,000 — $175,000 USD",
+      "posted": "2026-12-01T12:39:38-05:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308852007?gh_jid=5308852007",
+      "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308852007?gh_jid=5308852007",
+      "source": "greenhouse:andurilindustries",
+      "salary_min": 101000,
+      "salary_max": 175000,
+      "salary_fit": "Range reaches $140k",
+      "fit_score": 79,
+      "match_reasons": "Good ME fit | Matches: mechanical CAD/design, analysis/tolerances, mechanisms/assemblies | Gaps: Experience/start date not confirmed",
+      "match_version": "me-v2",
+      "match_tier": "Good ME fit",
+      "match_gaps": [
+        "Experience/start date not confirmed"
+      ],
+      "shortlist_eligible": true,
+      "company_context": "Costa Mesa defense hardware; mechanical design, manufacturing automation and test. Review posting-specific export/clearance requirements separately.",
+      "careers_url": "https://job-boards.greenhouse.io/andurilindustries",
+      "regions": [
+        "LA"
+      ],
+      "last_seen": "2026-12-03T16:39:54+00:00"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5308829007",
+      "company": "Anduril",
+      "title": "Electromechanical Engineer, Missiles",
+      "category": "Robotics / mechatronics",
+      "location": "Costa Mesa, California, United States",
+      "workstyle": "Unknown",
+      "employment": "Unspecified",
+      "experience_fit": "Experience not stated — review",
+      "salary": "$101,000 — $175,000 USD",
+      "posted": "2026-12-01T12:41:25-05:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308829007?gh_jid=5308829007",
+      "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308829007?gh_jid=5308829007",
+      "source": "greenhouse:andurilindustries",
+      "salary_min": 101000,
+      "salary_max": 175000,
+      "salary_fit": "Range reaches $140k",
+      "fit_score": 79,
+      "match_reasons": "Good ME fit | Matches: mechanical CAD/design, analysis/tolerances, mechanisms/assemblies | Gaps: Experience/start date not confirmed",
+      "match_version": "me-v2",
+      "match_tier": "Good ME fit",
+      "match_gaps": [
+        "Experience/start date not confirmed"
+      ],
+      "shortlist_eligible": true,
+      "company_context": "Costa Mesa defense hardware; mechanical design, manufacturing automation and test. Review posting-specific export/clearance requirements separately.",
+      "careers_url": "https://job-boards.greenhouse.io/andurilindustries",
+      "regions": [
+        "LA"
+      ],
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5116367007",
@@ -1360,7 +1433,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5196162007",
@@ -1392,7 +1465,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5225761007",
@@ -1424,7 +1497,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5254383007",
@@ -1456,7 +1529,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5232438007",
@@ -1488,7 +1561,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5209455007",
@@ -1520,7 +1593,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5249368007",
@@ -1552,7 +1625,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5293515007",
@@ -1584,7 +1657,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5122121007",
@@ -1616,7 +1689,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5112611007",
@@ -1648,7 +1721,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5280991007",
@@ -1680,7 +1753,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5225973007",
@@ -1712,7 +1785,71 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5308840007",
+      "company": "Anduril",
+      "title": "Mechanisms Engineer, Aircraft",
+      "category": "Hardware test / reliability",
+      "location": "Costa Mesa, California, United States",
+      "workstyle": "Unknown",
+      "employment": "Unspecified",
+      "experience_fit": "Experience not stated — review",
+      "salary": "$101,000 — $175,000 USD",
+      "posted": "2026-12-01T12:51:05-05:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308840007?gh_jid=5308840007",
+      "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308840007?gh_jid=5308840007",
+      "source": "greenhouse:andurilindustries",
+      "salary_min": 101000,
+      "salary_max": 175000,
+      "salary_fit": "Range reaches $140k",
+      "fit_score": 79,
+      "match_reasons": "Good ME fit | Matches: mechanical CAD/design, analysis/tolerances, mechanisms/assemblies | Gaps: Experience/start date not confirmed",
+      "match_version": "me-v2",
+      "match_tier": "Good ME fit",
+      "match_gaps": [
+        "Experience/start date not confirmed"
+      ],
+      "shortlist_eligible": true,
+      "company_context": "Costa Mesa defense hardware; mechanical design, manufacturing automation and test. Review posting-specific export/clearance requirements separately.",
+      "careers_url": "https://job-boards.greenhouse.io/andurilindustries",
+      "regions": [
+        "LA"
+      ],
+      "last_seen": "2026-12-03T16:39:54+00:00"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5308811007",
+      "company": "Anduril",
+      "title": "Mechanisms Engineer, Missiles",
+      "category": "Hardware test / reliability",
+      "location": "Costa Mesa, California, United States",
+      "workstyle": "Unknown",
+      "employment": "Unspecified",
+      "experience_fit": "Experience not stated — review",
+      "salary": "$101,000 — $175,000 USD",
+      "posted": "2026-12-01T12:47:47-05:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308811007?gh_jid=5308811007",
+      "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308811007?gh_jid=5308811007",
+      "source": "greenhouse:andurilindustries",
+      "salary_min": 101000,
+      "salary_max": 175000,
+      "salary_fit": "Range reaches $140k",
+      "fit_score": 79,
+      "match_reasons": "Good ME fit | Matches: mechanical CAD/design, analysis/tolerances, mechanisms/assemblies | Gaps: Experience/start date not confirmed",
+      "match_version": "me-v2",
+      "match_tier": "Good ME fit",
+      "match_gaps": [
+        "Experience/start date not confirmed"
+      ],
+      "shortlist_eligible": true,
+      "company_context": "Costa Mesa defense hardware; mechanical design, manufacturing automation and test. Review posting-specific export/clearance requirements separately.",
+      "careers_url": "https://job-boards.greenhouse.io/andurilindustries",
+      "regions": [
+        "LA"
+      ],
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5136367007",
@@ -1744,7 +1881,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5220660007",
@@ -1776,7 +1913,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5234527007",
@@ -1808,7 +1945,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5218901007",
@@ -1840,7 +1977,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5219476007",
@@ -1872,7 +2009,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5249772007",
@@ -1904,7 +2041,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:4905442007",
@@ -1936,7 +2073,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "official_html:antora:mechanical-engineer-plant-process-systems",
@@ -1968,7 +2105,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:5281310b-4e3f-4f27-97d3-613fc0797b20",
@@ -2000,7 +2137,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:d1d13abe-56c4-4af6-8075-cb8af82755a8",
@@ -2032,7 +2169,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:b1ab3edb-d296-40ec-a54a-3f6c605617a7",
@@ -2064,7 +2201,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:3a3f2f4b-300d-4010-a13e-efe12e54e14b",
@@ -2096,7 +2233,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:ff4db0b0-df14-4e5a-8072-d5fe65f9075d",
@@ -2128,7 +2265,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:4bf80c92-c4bf-46bd-bafd-40c5b6ef3f57",
@@ -2160,7 +2297,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:54379e73-c9f1-4c2c-9cdb-0721d4ac6fd9",
@@ -2192,7 +2329,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:367a070f-f712-4a0b-986a-da2fa6f3c8b3",
@@ -2224,7 +2361,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:26d3a331-d989-4b47-bf59-6bae7552bf61",
@@ -2256,7 +2393,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "apple_api:apple:200696100",
@@ -2288,7 +2425,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:applied:932de549-2882-4c0d-aeca-b4a8ef5f1f41",
@@ -2320,7 +2457,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4705260006",
@@ -2352,7 +2489,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4728059006",
@@ -2384,7 +2521,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4350927006",
@@ -2416,7 +2553,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4728675006",
@@ -2448,7 +2585,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4298100006",
@@ -2480,7 +2617,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4663009006",
@@ -2512,7 +2649,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4704831006",
@@ -2544,7 +2681,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4704829006",
@@ -2576,7 +2713,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:astranis:4349267006",
@@ -2608,7 +2745,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:atomicmachines:4437065009",
@@ -2640,7 +2777,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:atomicmachines:4437584009",
@@ -2672,7 +2809,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:atomicmachines:4478506009",
@@ -2704,39 +2841,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
-    },
-    {
-      "id": "greenhouse:castelioncorporation:4418921009",
-      "company": "Castelion",
-      "title": "Avionics Manufacturing Specialist, Harnessing",
-      "category": "Manufacturing / NPI",
-      "location": "Torrance, CA",
-      "workstyle": "Unknown",
-      "employment": "Unspecified",
-      "experience_fit": "Experience not stated — review",
-      "salary": "Not disclosed",
-      "posted": "2026-09-23T18:36:19-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4418921009",
-      "source_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4418921009",
-      "source": "greenhouse:castelioncorporation",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_fit": "Undisclosed — review",
-      "fit_score": 69,
-      "match_reasons": "Review / stretch | Matches: equipment/fixtures, fabrication/DFM, process/reliability testing | Gaps: Experience/start date not confirmed",
-      "match_version": "me-v2",
-      "match_tier": "Review / stretch",
-      "match_gaps": [
-        "Experience/start date not confirmed"
-      ],
-      "shortlist_eligible": false,
-      "company_context": "Torrance flight hardware, composites, manufacturing equipment and hardware testing. Review posting-specific export/clearance requirements separately.",
-      "careers_url": "https://job-boards.greenhouse.io/castelioncorporation",
-      "regions": [
-        "LA"
-      ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4418907009",
@@ -2769,7 +2874,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4386029009",
@@ -2801,7 +2906,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4386034009",
@@ -2833,7 +2938,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4471248009",
@@ -2865,7 +2970,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4411308009",
@@ -2897,7 +3002,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4407516009",
@@ -2929,7 +3034,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4413940009",
@@ -2961,7 +3066,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4452630009",
@@ -2973,7 +3078,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "Not disclosed",
-      "posted": "2026-10-14T19:49:58-04:00",
+      "posted": "2026-12-02T16:47:20-05:00",
       "apply_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4452630009",
       "source_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4452630009",
       "source": "greenhouse:castelioncorporation",
@@ -2993,7 +3098,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4465980009",
@@ -3025,7 +3130,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4416897009",
@@ -3058,7 +3163,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4390012009",
@@ -3090,7 +3195,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4395000009",
@@ -3122,7 +3227,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4421104009",
@@ -3154,7 +3259,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4393756009",
@@ -3186,7 +3291,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4413853009",
@@ -3218,7 +3323,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4386136009",
@@ -3250,7 +3355,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:cerebras:04ce4198-d9b6-4aae-ad11-97708033f94a",
@@ -3280,7 +3385,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:cobot:a29470cd-18d2-40b0-bf85-47a3a038e980",
@@ -3312,7 +3417,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:coram-ai:3dbdcba0-0d78-4e98-b62a-126572a4f01d",
@@ -3344,7 +3449,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:dexmate:a778a888-08ae-40f2-97bb-3fd9378ac408",
@@ -3376,7 +3481,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:dexmate:e6cb3330-bb25-4bd5-abaa-89be219b3815",
@@ -3408,7 +3513,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:doordashusa:8306636",
@@ -3420,7 +3525,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "$109,500 — $161,000 USD",
-      "posted": "2026-11-04T16:15:15-05:00",
+      "posted": "2026-12-01T13:33:03-05:00",
       "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8306636",
       "source_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8306636",
       "source": "greenhouse:doordashusa",
@@ -3440,7 +3545,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:doordashusa:8269219",
@@ -3452,7 +3557,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "$139,400 — $205,000 USD",
-      "posted": "2026-11-04T16:15:15-05:00",
+      "posted": "2026-12-01T13:33:03-05:00",
       "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8269219",
       "source_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8269219",
       "source": "greenhouse:doordashusa",
@@ -3472,7 +3577,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:figureai:4375064006",
@@ -3504,7 +3609,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:figureai:4410831006",
@@ -3536,7 +3641,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:figureai:4596418006",
@@ -3547,28 +3652,28 @@
       "workstyle": "Unknown",
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
-      "salary": "$120,000–$180,000 base / year",
-      "posted": "2026-10-08T14:49:14-04:00",
+      "salary": "$130,000–$200,000 base / year",
+      "posted": "2026-12-01T19:19:56-05:00",
       "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4596418006",
       "source_url": "https://job-boards.greenhouse.io/figureai/jobs/4596418006",
       "source": "greenhouse:figureai",
-      "salary_min": 120000,
-      "salary_max": 180000,
+      "salary_min": 130000,
+      "salary_max": 200000,
       "salary_fit": "Range reaches $140k",
-      "fit_score": 74,
-      "match_reasons": "Review / stretch | Matches: mechanical CAD/design, analysis/tolerances, process/reliability testing | Gaps: 2+ years: confirm internships count",
+      "fit_score": 64,
+      "match_reasons": "Review / stretch | Matches: mechanical CAD/design, analysis/tolerances, process/reliability testing | Gaps: 3+ years: stretch beyond new-grad experience",
       "match_version": "me-v2",
       "match_tier": "Review / stretch",
       "match_gaps": [
-        "2+ years: confirm internships count"
+        "3+ years: stretch beyond new-grad experience"
       ],
-      "shortlist_eligible": true,
+      "shortlist_eligible": false,
       "company_context": "San Jose humanoid robotics; mechanisms, actuators, mechanical design, test rigs and manufacturing are relevant to robotics and FSAE experience.",
       "careers_url": "https://www.figure.ai/careers",
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:figureai:4728462006",
@@ -3600,7 +3705,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:foundry-robotics:f4a52fae-cf78-4294-a4be-e70ef6099542",
@@ -3632,7 +3737,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:gritt:ed459ec7-84ba-415c-9c44-5be778a7c6b0",
@@ -3664,7 +3769,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:gritt:5a834deb-09aa-406c-8c8d-c5d7cc6818ad",
@@ -3696,7 +3801,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:19e3a4fe-5e6a-4fbd-bc02-42f226928907",
@@ -3728,7 +3833,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:7971f41e-f536-43d6-83ce-73337cae009f",
@@ -3761,7 +3866,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:f6a3e3da-6785-4f1e-a06a-8e84de8a4582",
@@ -3794,7 +3899,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:0e364752-1876-4c2c-84e4-f0f2fc738755",
@@ -3827,7 +3932,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:71c9bcfa-291b-4431-b754-1e439abf99b1",
@@ -3859,7 +3964,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:7c7c32d5-809f-4459-a998-b5a02bc5b064",
@@ -3892,7 +3997,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:4c478d59-08db-4226-9b92-06609d5564a4",
@@ -3925,7 +4030,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:5a3ffe52-83e8-454a-a8e7-7b6a21842743",
@@ -3957,7 +4062,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:a15a7eb7-1b0f-4b61-93db-fbfa22430efb",
@@ -3990,7 +4095,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:536321d0-70cd-4ffb-af14-6b552ab52bbb",
@@ -4023,7 +4128,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:9c42be16-3c5f-4694-88dd-333bcb916fda",
@@ -4056,7 +4161,7 @@
         "Bay Area",
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:hadrian-automation:7b1d500c-3c2e-48b3-9974-917a96b65e32",
@@ -4088,7 +4193,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:icarus:5475970008",
@@ -4120,7 +4225,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:icarus:5102826008",
@@ -4152,7 +4257,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5224259008",
@@ -4184,7 +4289,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5038677008",
@@ -4216,7 +4321,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5430836008",
@@ -4248,7 +4353,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5478655008",
@@ -4280,7 +4385,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5400313008",
@@ -4312,7 +4417,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5424245008",
@@ -4344,7 +4449,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5433722008",
@@ -4376,7 +4481,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5020121008",
@@ -4408,7 +4513,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5479317008",
@@ -4440,7 +4545,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5020126008",
@@ -4472,7 +4577,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5204344008",
@@ -4504,7 +4609,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5466539008",
@@ -4536,7 +4641,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5478486008",
@@ -4568,7 +4673,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5031528008",
@@ -4600,7 +4705,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4393124009",
@@ -4632,7 +4737,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4392123009",
@@ -4664,7 +4769,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4387970009",
@@ -4694,7 +4799,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4437002009",
@@ -4726,7 +4831,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4455005009",
@@ -4759,7 +4864,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4455036009",
@@ -4791,7 +4896,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4454978009",
@@ -4823,7 +4928,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4390072009",
@@ -4855,7 +4960,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:machindustries:4402256009",
@@ -4887,7 +4992,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:maticrobots:bfb0df27-bb17-46a1-919c-afd8c3d09a7d",
@@ -4919,7 +5024,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:maticrobots:1858e85e-c3be-4d05-9a43-083a84ba3255",
@@ -4951,7 +5056,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:maticrobots:76c07009-73b5-43e3-affb-d4fc20b9fe49",
@@ -4983,39 +5088,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
-    },
-    {
-      "id": "greenhouse:nerostechnologies:5057431007",
-      "company": "Neros",
-      "title": "Autonomy Mechatronics Engineer (Hardware & Test)",
-      "category": "Robotics / mechatronics",
-      "location": "Torrance, California, United States",
-      "workstyle": "Unknown",
-      "employment": "Unspecified",
-      "experience_fit": "0–3 years specified",
-      "salary": "$133,500–$187,000 base / year",
-      "posted": "2026-10-06T16:49:23-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5057431007",
-      "source_url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5057431007",
-      "source": "greenhouse:nerostechnologies",
-      "salary_min": 133500,
-      "salary_max": 187000,
-      "salary_fit": "Range reaches $140k",
-      "fit_score": 74,
-      "match_reasons": "Review / stretch | Matches: mechanical CAD/design, analysis/tolerances, equipment/fixtures | Gaps: 2+ years: confirm internships count",
-      "match_version": "me-v2",
-      "match_tier": "Review / stretch",
-      "match_gaps": [
-        "2+ years: confirm internships count"
-      ],
-      "shortlist_eligible": true,
-      "company_context": "Torrance drones; mechatronics, manufacturing design and electromechanical assembly. Review posting-specific export/clearance requirements separately.",
-      "careers_url": "https://job-boards.greenhouse.io/nerostechnologies",
-      "regions": [
-        "LA"
-      ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:nerostechnologies:5138283007",
@@ -5047,7 +5120,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:nerostechnologies:5226810007",
@@ -5079,7 +5152,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:nerostechnologies:5258985007",
@@ -5111,7 +5184,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:nerostechnologies:5278244007",
@@ -5143,7 +5216,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:nuro:8187498",
@@ -5175,7 +5248,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "workday:nvidia:Thermal-Design-Engineer_JR2029574",
@@ -5240,7 +5313,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:openai:a8a421d1-c9bb-4e37-8418-4e4d6b2ba29d",
@@ -5273,7 +5346,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:openai:2b87bb06-ba33-4cab-b950-0df12ca85dcf",
@@ -5305,7 +5378,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:openai:88e65467-7e19-4164-a1de-1d49d3f2dd52",
@@ -5337,7 +5410,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:openai:0cbc1196-37ee-4c41-b02b-12653309a8f7",
@@ -5369,7 +5442,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:openai:8a86b02b-6063-4124-863f-7e41e9849e22",
@@ -5401,7 +5474,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:radiant-industries:9a8c81a5-1a5d-47bf-8112-6dfdf30a7814",
@@ -5433,7 +5506,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:radiant-industries:7c03b63f-6eea-4452-8141-ea5a10be7fda",
@@ -5465,7 +5538,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:radiant-industries:556077a3-b938-4e18-a83e-436c6525f062",
@@ -5497,7 +5570,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:radiant-industries:75159ba3-fa50-448f-92ea-54c260d44200",
@@ -5529,7 +5602,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:radiant-industries:973dc667-7bd2-468a-a162-35732363a3b7",
@@ -5561,7 +5634,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:redwoodmaterials:5835808004",
@@ -5593,7 +5666,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8615771002",
@@ -5625,7 +5698,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8822916002",
@@ -5657,7 +5730,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8918048002",
@@ -5689,7 +5762,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8697118002",
@@ -5721,7 +5794,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8547676002",
@@ -5753,7 +5826,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8205991002",
@@ -5785,7 +5858,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8910141002",
@@ -5817,7 +5890,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8936583002",
@@ -5849,7 +5922,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8914636002",
@@ -5881,7 +5954,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8918138002",
@@ -5913,7 +5986,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8862051002",
@@ -5945,10 +6018,10 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
-      "id": "greenhouse:relativity:8889032002",
+      "id": "greenhouse:relativity:8952101002",
       "company": "Relativity Space",
       "title": "Manufacturing Engineer II, Primary Structures",
       "category": "Manufacturing / NPI",
@@ -5957,9 +6030,9 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$104,000 — $156,000 USD",
-      "posted": "2026-11-02T16:34:00-05:00",
-      "apply_url": "https://boards.greenhouse.io/relativity/jobs/8889032002?gh_jid=8889032002",
-      "source_url": "https://boards.greenhouse.io/relativity/jobs/8889032002?gh_jid=8889032002",
+      "posted": "2026-12-02T13:16:21-05:00",
+      "apply_url": "https://boards.greenhouse.io/relativity/jobs/8952101002?gh_jid=8952101002",
+      "source_url": "https://boards.greenhouse.io/relativity/jobs/8952101002?gh_jid=8952101002",
       "source": "greenhouse:relativity",
       "salary_min": 104000,
       "salary_max": 156000,
@@ -5977,7 +6050,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8787370002",
@@ -6009,7 +6082,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8929211002",
@@ -6041,7 +6114,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8900787002",
@@ -6073,7 +6146,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8900805002",
@@ -6105,7 +6178,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8885963002",
@@ -6137,7 +6210,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8770685002",
@@ -6169,7 +6242,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8927177002",
@@ -6201,7 +6274,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8716864002",
@@ -6233,7 +6306,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8638781002",
@@ -6265,7 +6338,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8892926002",
@@ -6297,7 +6370,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8694528002",
@@ -6329,7 +6402,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8948123002",
@@ -6361,7 +6434,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8937117002",
@@ -6393,7 +6466,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8934084002",
@@ -6425,7 +6498,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:relativity:8943519002",
@@ -6457,7 +6530,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:rocketlab:8037710003",
@@ -6489,7 +6562,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:rocketlab:7932677003",
@@ -6521,7 +6594,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:rocketlab:7850667003",
@@ -6553,7 +6626,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:skydio:31884513-c028-4ea2-ad65-d3f948a32afa",
@@ -6585,7 +6658,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:skydio:ba62805c-ebe7-4b99-85af-f58c807b4dd1",
@@ -6617,7 +6690,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:skydio:97f41217-653b-4a2c-bc91-86c76ecf85e3",
@@ -6649,7 +6722,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8816517002",
@@ -6681,7 +6754,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8784827002",
@@ -6713,7 +6786,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8784191002",
@@ -6746,7 +6819,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8738577002",
@@ -6778,7 +6851,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8639275002",
@@ -6810,7 +6883,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8842018002",
@@ -6842,7 +6915,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8682164002",
@@ -6874,7 +6947,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8904042002",
@@ -6906,7 +6979,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8696659002",
@@ -6938,7 +7011,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8635886002",
@@ -6970,7 +7043,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8843919002",
@@ -7002,7 +7075,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8950837002",
@@ -7034,7 +7107,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8817807002",
@@ -7066,7 +7139,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8601813002",
@@ -7098,7 +7171,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8742759002",
@@ -7130,7 +7203,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8927499002",
@@ -7162,7 +7235,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8896018002",
@@ -7194,7 +7267,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8876413002",
@@ -7226,7 +7299,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8679026002",
@@ -7258,7 +7331,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8803023002",
@@ -7290,7 +7363,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8849297002",
@@ -7322,39 +7395,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
-    },
-    {
-      "id": "greenhouse:spacex:8623357002",
-      "company": "SpaceX",
-      "title": "Manufacturing Engineer, Machine Shop (Starship)",
-      "category": "Manufacturing / NPI",
-      "location": "Hawthorne, CA",
-      "workstyle": "Unknown",
-      "employment": "Unspecified",
-      "experience_fit": "Experience not stated — review",
-      "salary": "$115,000–$140,000 base / year",
-      "posted": "2026-11-25T17:55:59-05:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8623357002?gh_jid=8623357002",
-      "source_url": "https://boards.greenhouse.io/spacex/jobs/8623357002?gh_jid=8623357002",
-      "source": "greenhouse:spacex",
-      "salary_min": 115000,
-      "salary_max": 140000,
-      "salary_fit": "Range reaches $140k",
-      "fit_score": 73,
-      "match_reasons": "Review / stretch | Matches: analysis/tolerances, fabrication/DFM, process/reliability testing | Gaps: Experience/start date not confirmed",
-      "match_version": "me-v2",
-      "match_tier": "Review / stretch",
-      "match_gaps": [
-        "Experience/start date not confirmed"
-      ],
-      "shortlist_eligible": true,
-      "company_context": "Rocket and spacecraft design, tooling, manufacturing equipment and test; Hawthorne. Review posting-specific export/clearance requirements separately.",
-      "careers_url": "https://job-boards.greenhouse.io/spacex",
-      "regions": [
-        "LA"
-      ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8939418002",
@@ -7386,7 +7427,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8815104002",
@@ -7418,7 +7459,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8748535002",
@@ -7450,7 +7491,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8681151002",
@@ -7482,7 +7523,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8920445002",
@@ -7514,7 +7555,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8952403002",
@@ -7546,7 +7587,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8950291002",
@@ -7578,7 +7619,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8649465002",
@@ -7610,7 +7651,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8900388002",
@@ -7642,7 +7683,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8727087002",
@@ -7674,7 +7715,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8661010002",
@@ -7706,7 +7747,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8604710002",
@@ -7738,7 +7779,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8607193002",
@@ -7770,7 +7811,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8569011002",
@@ -7802,7 +7843,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8752547002",
@@ -7832,7 +7873,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8766964002",
@@ -7862,7 +7903,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8811663002",
@@ -7894,7 +7935,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8700050002",
@@ -7926,7 +7967,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8703535002",
@@ -7958,7 +7999,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8904025002",
@@ -7990,7 +8031,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8632389002",
@@ -8022,7 +8063,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8654572002",
@@ -8054,7 +8095,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8895875002",
@@ -8086,7 +8127,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8817976002",
@@ -8118,7 +8159,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8766418002",
@@ -8150,7 +8191,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8933926002",
@@ -8182,7 +8223,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8959423002",
@@ -8214,7 +8255,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8948664002",
@@ -8246,7 +8287,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8900987002",
@@ -8278,7 +8319,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8928854002",
@@ -8310,7 +8351,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8652841002",
@@ -8342,7 +8383,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8946484002",
@@ -8374,7 +8415,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8646249002",
@@ -8406,7 +8447,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8871031002",
@@ -8438,7 +8479,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8687744002",
@@ -8470,7 +8511,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8644018002",
@@ -8502,7 +8543,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:spacex:8918376002",
@@ -8534,7 +8575,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:specter:463b9708-1e48-436e-894e-17a014be99e2",
@@ -8566,7 +8607,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:specter:5cd498d6-9f71-474f-a0c7-964ed4d24282",
@@ -8598,7 +8639,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:trueanomalyinc:5104217007",
@@ -8628,7 +8669,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:trueanomalyinc:5104245007",
@@ -8660,7 +8701,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8016297003",
@@ -8672,7 +8713,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$119,543–$172,673 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8016297003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8016297003",
       "source": "greenhouse:vardaspace",
@@ -8692,7 +8733,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8010110003",
@@ -8704,7 +8745,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$119,543–$172,673 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010110003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010110003",
       "source": "greenhouse:vardaspace",
@@ -8724,7 +8765,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8043396003",
@@ -8736,7 +8777,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$119,543–$172,673 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8043396003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8043396003",
       "source": "greenhouse:vardaspace",
@@ -8756,7 +8797,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8043387003",
@@ -8768,7 +8809,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$119,543–$172,673 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8043387003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8043387003",
       "source": "greenhouse:vardaspace",
@@ -8788,7 +8829,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8010106003",
@@ -8800,7 +8841,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$119,543–$172,673 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010106003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010106003",
       "source": "greenhouse:vardaspace",
@@ -8820,7 +8861,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:7989663003",
@@ -8832,7 +8873,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$119,543–$172,673 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/7989663003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/7989663003",
       "source": "greenhouse:vardaspace",
@@ -8852,7 +8893,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8197068003",
@@ -8864,7 +8905,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "$119,543–$172,673 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8197068003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8197068003",
       "source": "greenhouse:vardaspace",
@@ -8884,7 +8925,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8199325003",
@@ -8896,7 +8937,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$119,543–$152,749 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8199325003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8199325003",
       "source": "greenhouse:vardaspace",
@@ -8916,7 +8957,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8017264003",
@@ -8928,7 +8969,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$140,000–$180,000 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8017264003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8017264003",
       "source": "greenhouse:vardaspace",
@@ -8948,7 +8989,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8012030003",
@@ -8960,7 +9001,7 @@
       "employment": "Unspecified",
       "experience_fit": "0–3 years specified",
       "salary": "$119,543–$152,749 base / year",
-      "posted": "2026-11-30T13:03:03-05:00",
+      "posted": "2026-12-01T16:14:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8012030003",
       "source_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8012030003",
       "source": "greenhouse:vardaspace",
@@ -8980,7 +9021,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4585081006",
@@ -9012,7 +9053,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4709836006",
@@ -9044,7 +9085,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4694236006",
@@ -9076,7 +9117,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4705109006",
@@ -9108,7 +9149,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4729654006",
@@ -9140,7 +9181,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4621291006",
@@ -9172,7 +9213,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4712934006",
@@ -9204,7 +9245,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4727476006",
@@ -9236,7 +9277,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4703949006",
@@ -9268,7 +9309,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:vast:4702107006",
@@ -9300,7 +9341,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:westmag:1eadb4b5-9b25-4f17-b115-73c5341e3745",
@@ -9332,7 +9373,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "ashby:westmag:64a93fb9-ce73-4fe1-8936-52ee259be5fe",
@@ -9364,7 +9405,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7811811003",
@@ -9396,7 +9437,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7986086003",
@@ -9428,7 +9469,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7868268003",
@@ -9460,7 +9501,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7808622003",
@@ -9492,7 +9533,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7868241003",
@@ -9504,7 +9545,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "$130,000–$220,000 base / year",
-      "posted": "2026-11-30T20:01:20-05:00",
+      "posted": "2026-12-02T15:02:25-05:00",
       "apply_url": "https://www.zipline.com/open-roles/7868241003?gh_jid=7868241003",
       "source_url": "https://www.zipline.com/open-roles/7868241003?gh_jid=7868241003",
       "source": "greenhouse:flyzipline",
@@ -9522,7 +9563,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7849130003",
@@ -9534,7 +9575,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "$135,000–$225,000 base / year",
-      "posted": "2026-11-30T20:01:26-05:00",
+      "posted": "2026-12-02T15:02:25-05:00",
       "apply_url": "https://www.zipline.com/open-roles/7849130003?gh_jid=7849130003",
       "source_url": "https://www.zipline.com/open-roles/7849130003?gh_jid=7849130003",
       "source": "greenhouse:flyzipline",
@@ -9554,7 +9595,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:8209557003",
@@ -9566,7 +9607,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "$130,000–$240,000 base / year",
-      "posted": "2026-11-30T20:01:29-05:00",
+      "posted": "2026-12-02T15:02:25-05:00",
       "apply_url": "https://www.zipline.com/open-roles/8209557003?gh_jid=8209557003",
       "source_url": "https://www.zipline.com/open-roles/8209557003?gh_jid=8209557003",
       "source": "greenhouse:flyzipline",
@@ -9584,7 +9625,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7849112003",
@@ -9596,7 +9637,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "$145,000–$225,000 base / year",
-      "posted": "2026-11-30T20:01:33-05:00",
+      "posted": "2026-12-02T17:05:36-05:00",
       "apply_url": "https://www.zipline.com/open-roles/7849112003?gh_jid=7849112003",
       "source_url": "https://www.zipline.com/open-roles/7849112003?gh_jid=7849112003",
       "source": "greenhouse:flyzipline",
@@ -9616,7 +9657,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7855194003",
@@ -9628,7 +9669,7 @@
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
       "salary": "$130,000–$200,000 base / year",
-      "posted": "2026-11-30T20:01:36-05:00",
+      "posted": "2026-12-02T15:02:25-05:00",
       "apply_url": "https://www.zipline.com/open-roles/7855194003?gh_jid=7855194003",
       "source_url": "https://www.zipline.com/open-roles/7855194003?gh_jid=7855194003",
       "source": "greenhouse:flyzipline",
@@ -9648,7 +9689,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7810502003",
@@ -9680,7 +9721,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7807663003",
@@ -9710,7 +9751,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "lever:zoox:d53c9355-98ca-4d28-a769-cd54e85ff025",
@@ -9742,7 +9783,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     },
     {
       "id": "lever:zoox:e6a4bbe1-20ab-4f1f-af07-f06fabedeabd",
@@ -9774,7 +9815,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-01T04:45:58+00:00"
+      "last_seen": "2026-12-03T16:39:54+00:00"
     }
   ]
 }
