@@ -37,10 +37,10 @@ def _extract_location(text):
         if m:return m.group(1).strip(' ,:')
     return ''
 def fetch_official_html(src,role_pattern,senior_pattern,noneng_pattern,bay_match):
-    names={}
-    for listing in src['list_urls']:
+    names=dict(src.get('job_urls',{}))
+    for listing in src.get('list_urls',[]):
         links=extract_links(get_html(listing),listing,src['link_fragment'])
-        if not links:raise ValueError('No job links in listing HTML; site may require JavaScript or may have changed')
+        if not links and not names:raise ValueError('No job links in listing HTML; site may require JavaScript or may have changed')
         names.update(links)
     candidates=[(u,t) for u,t in names.items() if role_pattern.search(t) and not senior_pattern.search(t) and not noneng_pattern.search(t)]
     items=[]
