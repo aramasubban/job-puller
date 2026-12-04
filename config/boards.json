@@ -417,14 +417,6 @@
   },
   {
     "provider": "greenhouse",
-    "company": "Relativity Space",
-    "slug": "relativity",
-    "careers_url": "https://job-boards.greenhouse.io/relativity",
-    "company_context": "Long Beach launch vehicles, structures, additive manufacturing and factory equipment. Review posting-specific export/clearance requirements separately.",
-    "verified_on": "2026-10-15"
-  },
-  {
-    "provider": "greenhouse",
     "company": "Varda Space Industries",
     "slug": "vardaspace",
     "careers_url": "https://job-boards.greenhouse.io/vardaspace",
@@ -982,5 +974,263 @@
     "company": "GITAI",
     "careers_url": "https://job-boards.greenhouse.io/gitai",
     "company_context": "Los Angeles space-robotics mechanisms, structures, test and spacecraft hardware."
+  },
+  {
+    "provider": "ashby",
+    "slug": "bridgeneurotech",
+    "company": "Bridge Neurotech",
+    "careers_url": "https://www.bridgeneurotech.com/careers",
+    "company_context": "Redwood City ultrasound neurotechnology hardware; mechanical fixtures, precision positioning, prototyping and validation.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "bulwark-dynamics",
+    "company": "Bulwark Dynamics",
+    "careers_url": "https://bulwarkdynamics.com/careers/",
+    "company_context": "Autonomous maritime hardware, structures, actuation and prototype fabrication in the Bay Area.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "cowboyspace",
+    "company": "Cowboy Space",
+    "careers_url": "https://jobs.ashbyhq.com/cowboyspace",
+    "company_context": "San Carlos and Kent space/propulsion hardware; manufacturing equipment, tooling, mechanisms and hardware qualification.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "greenhouse",
+    "slug": "silananotechnologies",
+    "company": "Sila",
+    "careers_url": "https://www.silanano.com/careers",
+    "company_context": "Alameda battery-materials manufacturing equipment; reactor mechanics, thermal-fluid systems, fixtures and process scale-up.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "verustruct",
+    "company": "Verustruct",
+    "careers_url": "https://www.verustruct.com/careers",
+    "company_context": "Robotic construction hardware: mechanisms, actuation, fabrication and subsystem validation in Torrance.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "graymatter-robotics",
+    "company": "GrayMatter Robotics",
+    "careers_url": "https://graymatter-robotics.com/careers/",
+    "company_context": "Los Angeles robotic manufacturing systems, end-of-arm tooling, workholding and process integration. Separate bachelor new-grad roles from master-required robotics/software roles.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "official_html",
+    "slug": "coreshell-technologies",
+    "company": "Coreshell Technologies",
+    "careers_url": "https://coreshelltech.applytojob.com/apply",
+    "list_urls": [
+      "https://coreshelltech.applytojob.com/apply"
+    ],
+    "link_fragment": "/apply/",
+    "title_selector": "h1",
+    "location_selector": "body",
+    "location_pattern": "(San Leandro, CA)",
+    "company_context": "San Leandro silicon-anode battery manufacturing, cell equipment and process engineering. Process Engineer aL27ChHVZL returned HTTP410 on Nov25; never import expired indexed role.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "greenhouse",
+    "slug": "lunarenergy",
+    "company": "Lunar Energy",
+    "careers_url": "https://job-boards.greenhouse.io/lunarenergy",
+    "company_context": "Mountain View home energy products, power converters, battery systems, hardware validation and test stands. Electrical diagnostic/test automation depth must be checked separately.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "lever",
+    "slug": "pivotal",
+    "company": "Pivotal",
+    "careers_url": "https://jobs.lever.co/pivotal",
+    "company_context": "Palo Alto electric aircraft and battery hardware; battery safety/test engineering, fixtures and manufacturing. Posting-specific specialist electrical, high-voltage and flight qualification requirements need review.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "official_html",
+    "slug": "sprintray",
+    "company": "SprintRay",
+    "careers_url": "https://careers.sprintray.com/",
+    "list_urls": [
+      "https://careers.sprintray.com/"
+    ],
+    "link_fragment": "/jobs/",
+    "title_selector": "h1",
+    "location_selector": "body",
+    "location_pattern": "Location:\\s*(Los Angeles,\\s*CA)",
+    "company_context": "Los Angeles dental 3D printing hardware, mechanisms, precision motion, prototype fixtures and validation. Product-launch experience and simulation depth need posting-specific review.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "company",
+    "company": "Stealth-mode Battery Startup",
+    "careers_url": "https://jobs.ashbyhq.com/company",
+    "company_context": "San Jose/Fremont battery pack structures, process and manufacturing equipment; employer publicly recruits under a stealth name.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "avalanchefusion",
+    "company": "Avalanche Energy",
+    "careers_url": "https://jobs.ashbyhq.com/avalanchefusion",
+    "company_context": "Seattle/Tukwila compact fusion hardware; laboratory mechanical systems, fabrication, fixtures, vacuum and experimental testing.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "greenhouse",
+    "slug": "HorizonSurgicalSystems",
+    "company": "Horizon Surgical Systems",
+    "careers_url": "https://job-boards.greenhouse.io/HorizonSurgicalSystems",
+    "company_context": "Los Angeles microsurgical robotics; current senior mechanical and optical roles screened separately from early-career opportunities.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "pinpoint",
+    "slug": "impulsespace",
+    "company": "Impulse Space",
+    "postings_url": "https://impulsespace.pinpointhq.com/postings.json",
+    "careers_url": "https://www.impulsespace.com/careers",
+    "company_context": "Redondo Beach/Mojave spacecraft structures, mechanisms, propulsion, manufacturing and qualification hardware.",
+    "excluded_job_ids": {
+      "pinpoint:impulsespace:d84ae3cf-d7a7-426b-91ad-b301003f8d3e": "Verified mandatory 3-year optics specialty exclusion retained",
+      "pinpoint:impulsespace:9b91e30c-9709-4673-a4a1-f2f936b130b9": "Verified mandatory 3-year direct composite fabrication exclusion retained",
+      "pinpoint:impulsespace:8fd7b633-63e8-4d8d-8180-35bd1e3b8073": "Verified mandatory 3-year direct electrical harness fabrication exclusion retained",
+      "pinpoint:impulsespace:3aca7357-436f-4f8e-b585-f5759fe74d22": "Verified mandatory 3-year complete electrical interconnect design exclusion retained"
+    },
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "sunday",
+    "company": "Sunday Robotics",
+    "careers_url": "https://jobs.ashbyhq.com/sunday",
+    "company_context": "Redwood City home robotics; mechanical assemblies, rapid prototyping, DFM/DFA, tolerance analysis and production handoff. Two-year experience minimum and May 2027 availability require review.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "pivotrobotics",
+    "company": "Pivot Robotics",
+    "careers_url": "https://jobs.ashbyhq.com/pivotrobotics",
+    "company_context": "San Francisco industrial robotic grinding and finishing cells; fixtures, end effectors and deployment hardware. Prior indexed mechanical requisition unavailable; current board has no eligible role.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "remedyrobotics",
+    "company": "Remedy Robotics",
+    "careers_url": "https://jobs.ashbyhq.com/remedyrobotics",
+    "company_context": "Medical robotics for endovascular intervention; current mechanical opening is Senior and requires 5+ years, outside the 0–3-year scope.",
+    "excluded_job_ids": {},
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "greenhouse",
+    "slug": "harbingermotors",
+    "company": "Harbinger Motors",
+    "careers_url": "https://job-boards.greenhouse.io/harbingermotors",
+    "company_context": "Garden Grove EV platform, battery and drivetrain hardware, manufacturing/process development. Engineering experience and June2027 start need review.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "everstar",
+    "company": "Everstar",
+    "careers_url": "https://jobs.ashbyhq.com/everstar",
+    "company_context": "NYC robotic welding cells and nuclear manufacturing hardware integration; electrical-panel/P&ID and commissioning gaps remain explicit. Cover-letter applications need manual handling.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "official_html",
+    "slug": "licap-technologies",
+    "company": "LiCAP Technologies",
+    "careers_url": "https://ats.rippling.com/licap-technologies-inc",
+    "list_urls": [],
+    "job_urls": {
+      "https://ats.rippling.com/licap-technologies-inc/jobs/5930f473-ad89-4917-b222-711d0c81b8d2": "Manufacturing Process Engineer"
+    },
+    "link_fragment": "/jobs/",
+    "title_selector": "h1",
+    "location_pattern": "(Sacramento, (?:California|CA))",
+    "company_context": "Sacramento advanced electrode/energy-storage manufacturing; five-year experience stretch, $80k–$100k. Required process-improvement note needs manual handling.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "greenhouse",
+    "company": "Karman Space & Defense",
+    "slug": "karmanspacedefense",
+    "careers_url": "https://job-boards.greenhouse.io/karmanspacedefense",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "lever",
+    "company": "Odin Dynamics",
+    "slug": "odin-dynamics",
+    "careers_url": "https://jobs.lever.co/odin-dynamics",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "anysignal",
+    "company": "AnySignal",
+    "careers_url": "https://jobs.ashbyhq.com/anysignal",
+    "company_context": "Los Angeles RF and ground-station hardware company; mechanical/electromechanical design, test, manufacturing, and deployment. Review posting-specific export requirements.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "smartrecruiters",
+    "slug": "SGS",
+    "company": "SGS",
+    "careers_url": "https://jobs.smartrecruiters.com/SGS",
+    "company_context": "Mountain View reliability and certification test lab; environmental chambers, mechanical testing, instrumentation, data analysis and test reporting.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
   }
 ]
