@@ -1232,5 +1232,50 @@
     "company_context": "Mountain View reliability and certification test lab; environmental chambers, mechanical testing, instrumentation, data analysis and test reporting.",
     "search_scope": "ca-seattle-nyc",
     "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "mindrobotics",
+    "company": "Mind Robotics",
+    "careers_url": "https://jobs.ashbyhq.com/mindrobotics",
+    "company_context": "Palo Alto industrial robotics; actuator test infrastructure, mechanical design, prototyping and hardware labs.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "voyant-photonics",
+    "company": "Voyant Photonics",
+    "careers_url": "https://jobs.ashbyhq.com/voyant-photonics",
+    "company_context": "NYC LiDAR and photonics hardware; precision mechanical design, fixtures, optomechanical assembly and validation.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "droyd",
+    "company": "Droyd",
+    "careers_url": "https://jobs.ashbyhq.com/droyd",
+    "company_context": "San Francisco robotics; mechanical design, test fixtures, rapid prototyping and validation hardware.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "sifly",
+    "company": "SiFly",
+    "careers_url": "https://jobs.ashbyhq.com/sifly",
+    "company_context": "Santa Clara UAV hardware; mechanical systems, manufacturing test, prototypes and production validation.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
+  },
+  {
+    "provider": "ashby",
+    "slug": "aescape",
+    "company": "Aescape",
+    "careers_url": "https://jobs.ashbyhq.com/aescape",
+    "company_context": "NYC robotic wellness hardware; mechanical systems, reliability, manufacturing test and mechatronic validation.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5
   }
 ]
