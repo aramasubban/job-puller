@@ -1277,5 +1277,65 @@
     "company_context": "NYC robotic wellness hardware; mechanical systems, reliability, manufacturing test and mechatronic validation.",
     "search_scope": "ca-seattle-nyc",
     "max_required_years": 5
+  },
+  {
+    "provider": "greenhouse",
+    "slug": "peakenergy",
+    "company": "Peak Energy",
+    "careers_url": "https://peakenergy.com/get-in-touch/careers",
+    "company_context": "Burlingame sodium-ion energy storage; battery mechanical systems, manufacturing equipment and validation.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-07"
+  },
+  {
+    "provider": "ashby",
+    "slug": "dyna-robotics",
+    "company": "Dyna Robotics",
+    "careers_url": "https://jobs.ashbyhq.com/dyna-robotics",
+    "company_context": "Redwood City robotic hardware, NPI, integration and hardware support. Review management responsibilities separately.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-07"
+  },
+  {
+    "provider": "ashby",
+    "slug": "reflexrobotics",
+    "company": "Reflex Robotics",
+    "careers_url": "https://jobs.ashbyhq.com/reflexrobotics",
+    "company_context": "NYC wheeled humanoid robots; mechanical design, actuators, prototypes and production hardware.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-07"
+  },
+  {
+    "provider": "ashby",
+    "slug": "starfish-space-inc",
+    "company": "Starfish Space",
+    "careers_url": "https://www.starfishspace.com/careers/",
+    "company_context": "Tukwila spacecraft hardware, integration and test. Review citizenship/clearance requirements per posting.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-07"
+  },
+  {
+    "provider": "workday",
+    "host": "enovix.wd12.myworkdayjobs.com",
+    "tenant": "enovix",
+    "site": "External",
+    "company": "Enovix",
+    "careers_url": "https://www.enovix.com/careers",
+    "search_terms": [
+      "mechanical",
+      "manufacturing",
+      "equipment",
+      "process",
+      "test",
+      "quality"
+    ],
+    "company_context": "Fremont silicon-anode battery design, manufacturing equipment and validation. Disambiguate overseas factories.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-07"
   }
 ]
