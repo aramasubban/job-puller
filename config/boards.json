@@ -1337,5 +1337,15 @@
     "search_scope": "ca-seattle-nyc",
     "max_required_years": 5,
     "verified_on": "2026-12-07"
+  },
+  {
+    "provider": "greenhouse",
+    "slug": "bluecurrent",
+    "company": "Blue Current",
+    "careers_url": "https://job-boards.greenhouse.io/bluecurrent",
+    "company_context": "Hayward solid-state silicon battery materials and cells; process, equipment, quality and manufacturing engineering.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-07"
   }
 ]
