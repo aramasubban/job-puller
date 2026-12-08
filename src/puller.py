@@ -315,7 +315,7 @@ def parse_board(src, payload):
                 if block not in base_blocks: block.decompose()
             description = str(soup)
             # An edit timestamp does not establish when the employer posted a role.
-            published = j.get("first_published") or j.get("published_at") or ""
+            published = j.get("first_published") or j.get("first_published_at") or ""
         elif p == "lever":
             categories = j.get("categories") or {}
             locs = [categories.get("location", "")]
