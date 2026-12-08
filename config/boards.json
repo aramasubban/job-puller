@@ -1347,5 +1347,35 @@
     "search_scope": "ca-seattle-nyc",
     "max_required_years": 5,
     "verified_on": "2026-12-07"
+  },
+  {
+    "provider": "lever",
+    "slug": "kickmaker",
+    "company": "Kickmaker",
+    "careers_url": "https://jobs.lever.co/kickmaker",
+    "company_context": "Seattle mechanical and mechatronic product development, prototyping and robotics consulting; international roles require location screening.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-08"
+  },
+  {
+    "provider": "ashby",
+    "slug": "somana.tech",
+    "company": "Somana",
+    "careers_url": "https://jobs.ashbyhq.com/somana.tech",
+    "company_context": "San Francisco and NYC industrial robotics compute hardware and field integration; electrical and software specialties screened separately.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-08"
+  },
+  {
+    "provider": "ashby",
+    "slug": "nidus-technologies",
+    "company": "Nidus Technologies",
+    "careers_url": "https://jobs.ashbyhq.com/nidus-technologies",
+    "company_context": "NYC autonomous manufacturing systems and robotic hardware; distinguish technician and leadership roles.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-08"
   }
 ]
