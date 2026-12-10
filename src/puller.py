@@ -23,7 +23,7 @@ from http.client import IncompleteRead
 from urllib.parse import quote, urlsplit
 from src.matching import score_match, VERSION as MATCH_VERSION
 from src.enrichment import enrich, SECTOR_COMPANIES, SECTOR_TITLES
-from src.direct_employers import fetch_official_html, fetch_workday, fetch_amazon, fetch_icims, fetch_pinpoint, fetch_smartrecruiters
+from src.direct_employers import fetch_official_html, fetch_workday, fetch_amazon, fetch_icims, fetch_pinpoint, fetch_smartrecruiters, fetch_workable
 from src.enterprise_sources import fetch_apple, fetch_microsoft, fetch_google, fetch_tesla
 from urllib.request import Request, urlopen
 
@@ -399,13 +399,13 @@ def _fetch_source(src):
                 if enriched is not None:rows.append(enriched)
             else: rows.record_exclusion(rec,reasons)
         return rows
-    if p in ('workday','official_html','amazon','icims','pinpoint','smartrecruiters'):
+    if p in ('workday','official_html','amazon','icims','pinpoint','smartrecruiters','workable'):
         if p=='workday':
             items,detail=fetch_workday(src,ROLE_PATTERN,SENIOR,NON_ENGINEERING,TARGET_AREA)
         elif p=='official_html':
             items,detail=fetch_official_html(src,ROLE_PATTERN,SENIOR,NON_ENGINEERING,TARGET_AREA)
         else:
-            items,detail=({'amazon':fetch_amazon,'icims':fetch_icims,'pinpoint':fetch_pinpoint,'smartrecruiters':fetch_smartrecruiters}[p])(src,ROLE_PATTERN,SENIOR,NON_ENGINEERING,TARGET_AREA)
+            items,detail=({'amazon':fetch_amazon,'icims':fetch_icims,'pinpoint':fetch_pinpoint,'smartrecruiters':fetch_smartrecruiters,'workable':fetch_workable}[p])(src,ROLE_PATTERN,SENIOR,NON_ENGINEERING,TARGET_AREA)
         rows=ScreenedJobs(detail.get('candidate_links',len(items)))
         for item in items:
             title=item['title']
@@ -416,7 +416,7 @@ def _fetch_source(src):
                 'location':item['location'],'workstyle':'Unknown',
                 'employment':item.get('employment','Unspecified'),
                 'experience_fit':experience_fit(title,description),
-                'salary':item.get('salary',''),'published_starting_pay':item.get('published_starting_pay'),'posted':item.get('posted',''),
+                'salary':item.get('salary',''),'published_starting_pay':item.get('published_starting_pay'),'posted':item.get('posted',''),'posted_source':item.get('posted_source',''),
                 'apply_url':item['url'],'source_url':item['url'],'source':source_key(src)
             }
             reasons=exclusion_reasons({**rec,'description':description})

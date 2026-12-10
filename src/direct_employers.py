@@ -104,7 +104,16 @@ def fetch_workday(src,role_pattern,senior_pattern,noneng_pattern,bay_match):
     for path,rec in list(jobs.items())[:int(src.get('max_details',50))]:
         try:
             info=get_json(base+path).get('jobPostingInfo',{})
+            if info.get('canApply') is False or info.get('posted') is False:
+                continue
             rec['title']=info.get('title') or rec['title'];rec['description']=info.get('jobDescription','');rec['employment']=info.get('timeType','Unspecified')
+            # The listing's postedOn is a relative display label. The public
+            # detail payload supplies the employer's exact publication day.
+            # Never substitute an update timestamp or the observation time.
+            start_date=str(info.get('startDate') or '')
+            rec['posted']=start_date if re.fullmatch(r'\d{4}-\d{2}-\d{2}',start_date) else ''
+            rec['posted_source']='jobPostingInfo.startDate' if rec['posted'] else ''
+            rec['external_id']=str(info.get('jobReqId') or path.rstrip('/').split('/')[-1])
             # Some Workday employers publish numeric USD bands without a dollar sign.
             pay_text=BeautifulSoup(rec['description'],'html.parser').get_text(' ',strip=True)
             pay=re.search(r'Annual Salary USD\s*([\d,]+)\s*[-–—]\s*([\d,]+)',pay_text,re.I)
@@ -117,7 +126,33 @@ def fetch_workday(src,role_pattern,senior_pattern,noneng_pattern,bay_match):
             out.append(rec)
         except Exception:continue
     if jobs and not out:raise ValueError('Workday matching jobs found but no job details retrieved')
-    return out,{'candidate_links':len(jobs),'considered':min(len(jobs),50),'partial':len(jobs)>50}
+    limit=int(src.get('max_details',50))
+    return out,{'candidate_links':len(jobs),'considered':min(len(jobs),limit),'partial':len(jobs)>limit}
+
+def fetch_workable(src,role_pattern,senior_pattern,noneng_pattern,bay_match):
+    """Employer's public Workable widget plus full published job details."""
+    slug=src['slug']
+    board=get_json('https://apply.workable.com/api/v1/widget/accounts/'+slug)
+    postings=board.get('jobs')
+    if not isinstance(postings,list):raise ValueError('Workable widget missing jobs')
+    out=[]
+    for post in postings:
+        title=post.get('title','')
+        location=', '.join(str(post.get(k) or '') for k in ('city','state','country'))
+        if not (_eligible_workable_title(title,role_pattern,senior_pattern,noneng_pattern) and bay_match.search(location)):continue
+        ident=str(post.get('shortcode') or '')
+        if not ident:continue
+        detail=get_json('https://apply.workable.com/api/v2/accounts/'+slug+'/jobs/'+ident)
+        if detail.get('state')!='published' or detail.get('isInternal'):continue
+        desc=' '.join(label+': '+str(detail.get(k) or '') for k,label in [('description','Responsibilities'),('requirements','Required Qualifications'),('benefits','Benefits')])
+        pay=''
+        if detail.get('salary_currency_iso_code')=='USD' and detail.get('salary_frequency')=='year' and detail.get('salary_from') and detail.get('salary_to'):
+            pay=f"${detail['salary_from']:,}–${detail['salary_to']:,} base / year"
+        out.append({'external_id':ident,'url':f'https://apply.workable.com/{slug}/j/{ident}/','title':detail.get('title') or title,'location':location,'description':desc,'employment':'Full-time' if detail.get('type')=='full' else detail.get('type','Unspecified'),'posted':detail.get('published') or '', 'posted_source':'published','salary':pay})
+    return out,{'candidate_links':len(postings),'partial':False}
+
+def _eligible_workable_title(title,role,senior,noneng):
+    return bool(role.search(title) and not senior.search(title) and not noneng.search(title))
 
 
 def fetch_amazon(src,role,senior,noneng,bay):

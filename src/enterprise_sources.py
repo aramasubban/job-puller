@@ -8,6 +8,7 @@ import re
 import time
 from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from xml.etree import ElementTree as ET
 from bs4 import BeautifulSoup
 
@@ -183,7 +184,12 @@ def fetch_google(src,role,senior,noneng,bay):
     return list(jobs.values())
 
 def fetch_tesla(src,role,senior,noneng,bay):
-    state=json.loads(_request("https://www.tesla.com/cua-api/apps/careers/state"))
+    try:
+        state=json.loads(_request("https://www.tesla.com/cua-api/apps/careers/state"))
+    except HTTPError as error:
+        if error.code in (403,429):
+            raise RuntimeError(f'Tesla public careers access denied (HTTP {error.code}); inventory unverified, retain prior records; no automatic bypass or empty-board inference') from error
+        raise
     lookup=state.get("lookup") or {};posts=state.get("listings")
     if not isinstance(posts,list):raise ValueError("Tesla state API missing listings")
     locations=lookup.get("locations") or {}
@@ -205,6 +211,7 @@ def fetch_tesla(src,role,senior,noneng,bay):
             raise ValueError('Tesla detail missing ID/requirements')
         rec.update(title=d.get('title') or rec['title'],location=d.get('location') or rec['location'],
                    employment=d.get('timeType') or 'Unspecified',
+                   posted=str(d.get('datePosted') or ''),
                    description=' '.join(label+': '+str(d.get(k) or '') for k,label in [('jobDescription','About the role'),('jobResponsibilities','Responsibilities'),('jobRequirements','Required Qualifications'),('jobCompensationAndBenefits','Pay and Benefits')]))
         return rec
     # Bounded, explicit partial scan; prioritize strongest relevant specialties.

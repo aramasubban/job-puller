@@ -1377,5 +1377,35 @@
     "search_scope": "ca-seattle-nyc",
     "max_required_years": 5,
     "verified_on": "2026-12-08"
+  },
+  {
+    "provider": "ashby",
+    "slug": "amca",
+    "company": "Amca",
+    "careers_url": "https://www.amca.com/careers",
+    "company_context": "El Segundo aerospace industrial hardware; mechanical design, manufacturing, development and qualification/acceptance test. Engineering internships and project teams are explicitly accepted for test roles.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "provider": "greenhouse",
+    "slug": "rangeviewinc",
+    "company": "Rangeview",
+    "careers_url": "https://rangeview.com/careers",
+    "company_context": "El Segundo metal-casting equipment, automation and mechatronics. Screen explicit Senior/Staff level separately from experience stretches.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "provider": "workable",
+    "slug": "trl11-inc",
+    "company": "TRL11",
+    "careers_url": "https://apply.workable.com/trl11-inc/",
+    "company_context": "Irvine space electro-optical hardware; environmental qualification, fixtures, DAQ, vibration and thermal-vacuum test. Workable public publication dates verified.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-10"
   }
 ]
