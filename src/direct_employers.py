@@ -1,5 +1,6 @@
 """Best-effort employer-career adapters. Never interpret a parse error as zero jobs."""
 import json,re,time
+from datetime import datetime
 from pathlib import PurePosixPath
 from urllib.parse import urljoin,urlsplit,unquote
 from urllib.request import Request,urlopen
@@ -155,6 +156,13 @@ def _eligible_workable_title(title,role,senior,noneng):
     return bool(role.search(title) and not senior.search(title) and not noneng.search(title))
 
 
+def _amazon_posted_day(value):
+    # The public API can emit double spaces, e.g. "December  9, 2026".
+    # Normalize the exact official calendar date; relative labels stay unknown.
+    value=re.sub(r'\s+',' ',str(value or '')).strip()
+    try:return datetime.strptime(value,'%B %d, %Y').date().isoformat()
+    except ValueError:return ''
+
 def fetch_amazon(src,role,senior,noneng,bay):
     from urllib.parse import urlencode
     jobs={}; checked=0
@@ -178,7 +186,7 @@ def fetch_amazon(src,role,senior,noneng,bay):
                     if not role.search(title) or senior.search(title) or noneng.search(title) or not bay.search(loc):continue
                     path=j.get('job_path') or '/en/jobs/'+str(j['id']);match=re.search(r'/jobs/(\d+)',path);ident=match.group(1) if match else str(j['id'])
                     desc='Description '+j.get('description','')+' Basic Qualifications '+j.get('basic_qualifications','')+' Preferred Qualifications '+j.get('preferred_qualifications','')
-                    jobs[ident]={'external_id':ident,'title':title,'location':loc,'url':urljoin('https://www.amazon.jobs',path),'description':desc,'employment':'FullTime','posted':j.get('posted_date','')}
+                    jobs[ident]={'external_id':ident,'title':title,'location':loc,'url':urljoin('https://www.amazon.jobs',path),'description':desc,'employment':'FullTime','posted':_amazon_posted_day(j.get('posted_date','')),'posted_source':'posted_date'}
                 if offset+len(listings)>=page.get('hits',0) or not listings:break
     for j in jobs.values():
         if 'Cloud Hardware Development Engineer, AWS - Early Career' in j['title']:

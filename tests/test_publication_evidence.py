@@ -1,12 +1,16 @@
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
-from src.direct_employers import fetch_workday, fetch_workable
+from src.direct_employers import fetch_workday, fetch_workable, _amazon_posted_day
 from src.enterprise_sources import fetch_tesla
 from src.puller import ROLE_PATTERN, SENIOR, NON_ENGINEERING, BAY_AREA
 from src.puller import fetch_source, ScreenedJobs
 
 class PublicationEvidenceTest(unittest.TestCase):
+    def test_amazon_exact_month_date_with_extra_whitespace(self):
+        self.assertEqual(_amazon_posted_day('December  9, 2026'),'2026-12-09')
+        self.assertEqual(_amazon_posted_day('Posted Yesterday'),'')
+
     def test_workday_exact_date_and_stable_requisition(self):
         cfg={'host':'example.wd5.myworkdayjobs.com','tenant':'e','site':'Jobs','max_pages':1}
         listing={'jobPostings':[{'title':'Mechanical Engineer','locationsText':'Fremont, CA','externalPath':'/job/Mechanical_R123','postedOn':'Posted Yesterday'}],'total':1}
