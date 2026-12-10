@@ -439,9 +439,14 @@ def fetch_source(src):
     # when a future broad title/score pass would otherwise include them.
     excluded = src.get('excluded_job_ids', {})
     if excluded:
+        # Older Workday tracker keys included a mutable title slug. Preserve
+        # exact-role decisions when the adapter now uses the stable jobReqId.
+        workday_excluded = {str(k).rsplit(':',1)[-1].rsplit('_',1)[-1].lower():v for k,v in excluded.items()} if src.get('provider')=='workday' else {}
         retained = []
         for job in rows:
             reason = excluded.get(job.get('id'))
+            if not reason and workday_excluded:
+                reason=workday_excluded.get(str(job.get('id','')).rsplit(':',1)[-1].rsplit('_',1)[-1].lower())
             if reason:
                 rows.record_exclusion(job, [reason])
             else:

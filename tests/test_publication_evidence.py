@@ -4,6 +4,7 @@ from urllib.error import HTTPError
 from src.direct_employers import fetch_workday, fetch_workable
 from src.enterprise_sources import fetch_tesla
 from src.puller import ROLE_PATTERN, SENIOR, NON_ENGINEERING, BAY_AREA
+from src.puller import fetch_source, ScreenedJobs
 
 class PublicationEvidenceTest(unittest.TestCase):
     def test_workday_exact_date_and_stable_requisition(self):
@@ -35,3 +36,11 @@ class PublicationEvidenceTest(unittest.TestCase):
         with patch('src.enterprise_sources._request',side_effect=HTTPError('url',403,'Forbidden',{},None)):
             with self.assertRaisesRegex(RuntimeError,'retain prior records'):
                 fetch_tesla({},ROLE_PATTERN,SENIOR,NON_ENGINEERING,BAY_AREA)
+
+    def test_workday_old_slug_exclusion_survives_stable_id(self):
+        rows=ScreenedJobs(1)
+        rows.append({'id':'workday:example:R123','title':'Mechanical Engineer','location':'Fremont, CA','fit_score':80})
+        cfg={'provider':'workday','excluded_job_ids':{'workday:example:Old-Title_R123':'Verified exact-role exclusion'}}
+        with patch('src.puller._fetch_source',return_value=rows):out=fetch_source(cfg)
+        self.assertEqual(len(out),0)
+        self.assertEqual(out.excluded_roles[0]['reasons'],['Verified exact-role exclusion'])
