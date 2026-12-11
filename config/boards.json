@@ -889,12 +889,12 @@
     "verified_on": "2026-11-09"
   },
   {
-    "provider": "lever",
+    "provider": "ashby",
     "company": "Shield AI",
-    "slug": "shieldai",
+    "slug": "shield",
     "careers_url": "https://shield.ai/careers/",
     "company_context": "Autonomous aircraft and flight hardware; Seattle mechanical test systems, structures, manufacturing and validation.",
-    "verified_on": "2026-11-11"
+    "verified_on": "2026-12-11"
   },
   {
     "provider": "greenhouse",
@@ -1407,5 +1407,72 @@
     "search_scope": "ca-seattle-nyc",
     "max_required_years": 5,
     "verified_on": "2026-12-10"
+  },
+  {
+    "provider": "ashby",
+    "slug": "beyondreachlabs",
+    "company": "Beyond Reach Labs",
+    "careers_url": "https://jobs.ashbyhq.com/beyondreachlabs",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "company_context": "New York City hardware development; mechanical design, manufacturing, test infrastructure and validation.",
+    "verified_on": "2026-12-11"
+  },
+  {
+    "provider": "ashby",
+    "slug": "midjourney",
+    "company": "Midjourney",
+    "careers_url": "https://jobs.ashbyhq.com/midjourney",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "company_context": "San Francisco research hardware and medical systems; physical test, mechanical systems and prototypes.",
+    "verified_on": "2026-12-11"
+  },
+  {
+    "provider": "ashby",
+    "slug": "hexmodal",
+    "company": "Hexmodal Technologies",
+    "careers_url": "https://jobs.ashbyhq.com/hexmodal",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "company_context": "New York City connected physical monitoring devices; hardware test and manufacturing qualification; verify discipline depth.",
+    "verified_on": "2026-12-11"
+  },
+  {
+    "provider": "ashby",
+    "slug": "nox-metals",
+    "company": "NOX METALS",
+    "careers_url": "https://jobs.ashbyhq.com/nox-metals",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "company_context": "Los Angeles advanced manufacturing automation; equipment, process and production engineering.",
+    "verified_on": "2026-12-11"
+  },
+  {
+    "provider": "greenhouse",
+    "slug": "meshopticaltechnologies",
+    "company": "Mesh Optical Technologies",
+    "careers_url": "https://job-boards.greenhouse.io/meshopticaltechnologies",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "company_context": "Gardena optical interconnect hardware; mechanical integration, manufacturing equipment, process and validation engineering.",
+    "verified_on": "2026-12-11"
+  },
+  {
+    "provider": "official_html",
+    "slug": "provenmetal",
+    "company": "ProvenMetal",
+    "careers_url": "https://provenmetal.com/careers",
+    "list_urls": [
+      "https://provenmetal.com/careers"
+    ],
+    "link_fragment": "/careers",
+    "title_selector": "h1",
+    "location_pattern": "(San Francisco, CA)",
+    "company_context": "San Francisco circuit-board manufacturing startup; equipment automation, instrumentation and process development. Official manufacturing role accepts mechanical fundamentals and all levels including new grads; original publication date is not supplied, so held from the fresh queue.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-11",
+    "location_selector": "#role"
   }
 ]
