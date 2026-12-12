@@ -65,7 +65,7 @@ TARGET_AREA = re.compile("|".join(BAY_AREA_PATTERNS + LA_PATTERNS + SEATTLE_PATT
 def _legacy_job_regions(location):
     regions=[]
     for segment in re.split(r";|\n|\s/\s",location or ""):
-        if re.search(r"\b(?:Ireland|Costa Rica|New Jersey|New York|Virginia|Texas|Ohio|Massachusetts|Oregon|OR|NJ|NY|VA|TX|OH|MA)\b",segment,re.I):continue
+        if re.search(r"\b(?:Ireland|Costa Rica|Missouri|MO|New Jersey|New York|Virginia|Texas|Ohio|Massachusetts|Oregon|OR|NJ|NY|VA|TX|OH|MA)\b",segment,re.I):continue
         if BAY_AREA.search(segment) and 'Bay Area' not in regions:regions.append('Bay Area')
         if GREATER_LA.search(segment) and 'LA' not in regions:regions.append('LA')
         if GREATER_SEATTLE.search(segment) and 'Seattle' not in regions:regions.append('Seattle')
@@ -79,7 +79,7 @@ def job_regions(location):
     regions=_legacy_job_regions(location)
     if EXPANDED_SCOPE:
         for segment in re.split(r';|\n|\s/\s',location or ''):
-            if re.search(r'\b(?:Ireland|Costa Rica|Canada|Toronto|Vancouver|Montreal|Kansas|New Jersey|Texas|Ohio|Massachusetts|Oregon|KS|NJ|TX|OH|MA)\b',segment,re.I):continue
+            if re.search(r'\b(?:Ireland|Costa Rica|Missouri|MO|Canada|Toronto|Vancouver|Montreal|Kansas|New Jersey|Texas|Ohio|Massachusetts|Oregon|KS|NJ|TX|OH|MA)\b',segment,re.I):continue
             if NYC_AREA.search(segment) and 'NYC' not in regions:regions.append('NYC')
             if CALIFORNIA_AREA.search(segment) and not (BAY_AREA.search(segment) or GREATER_LA.search(segment)) and 'Other CA' not in regions:regions.append('Other CA')
     return regions
