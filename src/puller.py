@@ -159,6 +159,13 @@ def required_experience_years(description):
     minima += [int(m.group(1)) for m in re.finditer(r'(\d{1,2})\s+years?\s+of\s+progressive,?\s+post[- ]baccalaureate\s+experience', text, re.I)]
     if required_section:
         minima += [int(m.group(1)) for m in re.finditer(r'(?<!\d)(\d{1,2})\+\s+years?\s+of\b',text[required_section.end():],re.I)]
+        # Some qualification lists omit "of experience": e.g. "5–10 years
+        # structural/mechanical engineering" or "5 years mechanisms design".
+        # Ranges were reduced to their lower bound above; preferred text was
+        # already removed. Require an engineering activity, not company age.
+        minima += [int(m.group(1)) for m in re.finditer(
+            r'(?<!\d)(\d{1,2})\+?\s+years?\s+(?:[\w/-]+\s+){0,4}(?:engineering|design|development)\b',
+            text[required_section.end():], re.I)]
     minima += [int(m.group(1)) for m in re.finditer(r'experience[^.]{0,120}?\((\d{1,2})\+?\s+years?\)', text, re.I)]
     return max(minima, default=0)
 
