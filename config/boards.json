@@ -156,10 +156,20 @@
     "careers_url": "https://job-boards.greenhouse.io/atoms"
   },
   {
-    "provider": "greenhouse",
-    "slug": "pebblelife",
+    "provider": "official_html",
+    "slug": "pebble-kula",
     "company": "Pebble",
-    "careers_url": "https://job-boards.greenhouse.io/pebblelife"
+    "careers_url": "https://careers.kula.ai/pebblelife",
+    "list_urls": [
+      "https://careers.kula.ai/pebblelife"
+    ],
+    "link_fragment": "/pebblelife/",
+    "title_selector": "h1",
+    "location_pattern": "(Fremont, California, United States)",
+    "company_context": "Fremont electric RV hardware. Employer company page now links its Kula careers board; retired Greenhouse URL returned404. Verify original publication dates before any future import.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-14"
   },
   {
     "provider": "greenhouse",
@@ -1474,5 +1484,45 @@
     "max_required_years": 5,
     "verified_on": "2026-12-11",
     "location_selector": "#role"
+  },
+  {
+    "provider": "ashby",
+    "slug": "carbon-robotics",
+    "company": "Carbon Robotics",
+    "careers_url": "https://jobs.ashbyhq.com/carbon-robotics",
+    "company_context": "Seattle agricultural robotics hardware; mechanical systems, manufacturing processes, tooling and field validation.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-14"
+  },
+  {
+    "provider": "ashby",
+    "slug": "vital-lyfe",
+    "company": "Vital Lyfe",
+    "careers_url": "https://jobs.ashbyhq.com/vital-lyfe",
+    "company_context": "Los Angeles electromechanical hardware; manufacturing methods, equipment, product mechanics and supplier quality.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-14"
+  },
+  {
+    "provider": "ashby",
+    "slug": "sesame",
+    "company": "Sesame",
+    "careers_url": "https://jobs.ashbyhq.com/sesame",
+    "company_context": "Consumer hardware manufacturing processes, fixturing, mechanical systems and supplier production.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-14"
+  },
+  {
+    "provider": "ashby",
+    "slug": "criticalloop",
+    "company": "Critical Loop",
+    "careers_url": "https://jobs.ashbyhq.com/criticalloop",
+    "company_context": "Electromechanical power and battery-management hardware; manufacturing, quality and integration engineering.",
+    "search_scope": "ca-seattle-nyc",
+    "max_required_years": 5,
+    "verified_on": "2026-12-14"
   }
 ]
