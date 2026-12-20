@@ -5,7 +5,7 @@ TARGET=140_000
 MONEY_RANGE=re.compile(r"\$\s*([\d,]{2,9})(?:\.\d+)?\s*(?:-|–|—|to)\s*\$?\s*([\d,]{2,9})(?:\.\d+)?",re.I)
 K_RANGE=re.compile(r"\$\s*(\d{2,3}(?:\.\d+)?)\s*[kK]\s*(?:-|–|—|to)\s*\$?\s*(\d{2,3}(?:\.\d+)?)\s*[kK]",re.I)
 SECTOR_COMPANIES=re.compile(r"(?!)")
-SECTOR_TITLES=re.compile(r"\b(hvac|heating,? ventilation|air conditioning|building services|mep engineer|data center mechanical engineer|facilities mechanical engineer|plumbing|refrigeration)\b",re.I)
+SECTOR_TITLES=re.compile(r"\b(hvac|heating,? ventilation|air conditioning|building services|mep engineer|data center mechanical engineer|mechanical engineer.{0,12}data center|facilities mechanical engineer|plumbing|refrigeration)\b",re.I)
 def salary_range(text):
     text=str(text or ''); matches=[]
     for m in K_RANGE.finditer(text):
@@ -29,4 +29,5 @@ def enrich(job,description):
         job['salary_min']=job['published_starting_pay'];job['salary_max']=None
         job['salary_fit']='Published starting pay; ceiling unlisted — review'
     job.update(score_match(job, description))
+    job['description'] = description  # Public JD evidence, for reproducible rescoring.
     return job

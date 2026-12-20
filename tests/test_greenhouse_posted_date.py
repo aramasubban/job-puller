@@ -7,3 +7,7 @@ class GreenhousePostedDate(unittest.TestCase):
   self.assertEqual(self.record(updated_at='2026-11-09T12:00:00Z')['posted'],'')
  def test_explicit_publication_date_survives(self):
   self.assertEqual(self.record(first_published='2026-11-01T12:00:00Z',updated_at='2026-11-09T12:00:00Z')['posted'],'2026-11-01T12:00:00Z')
+ def test_documented_original_publication_alias_survives(self):
+  self.assertEqual(self.record(first_published_at='2026-12-04T12:00:00Z')['posted'],'2026-12-04T12:00:00Z')
+ def test_ambiguous_publication_field_is_not_original_date(self):
+  self.assertEqual(self.record(published_at='2026-12-04T12:00:00Z')['posted'],'')

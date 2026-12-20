@@ -1,5 +1,6 @@
 """Best-effort employer-career adapters. Never interpret a parse error as zero jobs."""
 import json,re,time
+from datetime import datetime
 from pathlib import PurePosixPath
 from urllib.parse import urljoin,urlsplit,unquote
 from urllib.request import Request,urlopen
@@ -37,10 +38,10 @@ def _extract_location(text):
         if m:return m.group(1).strip(' ,:')
     return ''
 def fetch_official_html(src,role_pattern,senior_pattern,noneng_pattern,bay_match):
-    names={}
-    for listing in src['list_urls']:
+    names=dict(src.get('job_urls',{}))
+    for listing in src.get('list_urls',[]):
         links=extract_links(get_html(listing),listing,src['link_fragment'])
-        if not links:raise ValueError('No job links in listing HTML; site may require JavaScript or may have changed')
+        if not links and not names:raise ValueError('No job links in listing HTML; site may require JavaScript or may have changed')
         names.update(links)
     candidates=[(u,t) for u,t in names.items() if role_pattern.search(t) and not senior_pattern.search(t) and not noneng_pattern.search(t)]
     items=[]
@@ -104,7 +105,16 @@ def fetch_workday(src,role_pattern,senior_pattern,noneng_pattern,bay_match):
     for path,rec in list(jobs.items())[:int(src.get('max_details',50))]:
         try:
             info=get_json(base+path).get('jobPostingInfo',{})
+            if info.get('canApply') is False or info.get('posted') is False:
+                continue
             rec['title']=info.get('title') or rec['title'];rec['description']=info.get('jobDescription','');rec['employment']=info.get('timeType','Unspecified')
+            # The listing's postedOn is a relative display label. The public
+            # detail payload supplies the employer's exact publication day.
+            # Never substitute an update timestamp or the observation time.
+            start_date=str(info.get('startDate') or '')
+            rec['posted']=start_date if re.fullmatch(r'\d{4}-\d{2}-\d{2}',start_date) else ''
+            rec['posted_source']='jobPostingInfo.startDate' if rec['posted'] else ''
+            rec['external_id']=str(info.get('jobReqId') or path.rstrip('/').split('/')[-1])
             # Some Workday employers publish numeric USD bands without a dollar sign.
             pay_text=BeautifulSoup(rec['description'],'html.parser').get_text(' ',strip=True)
             pay=re.search(r'Annual Salary USD\s*([\d,]+)\s*[-–—]\s*([\d,]+)',pay_text,re.I)
@@ -117,8 +127,41 @@ def fetch_workday(src,role_pattern,senior_pattern,noneng_pattern,bay_match):
             out.append(rec)
         except Exception:continue
     if jobs and not out:raise ValueError('Workday matching jobs found but no job details retrieved')
-    return out,{'candidate_links':len(jobs),'considered':min(len(jobs),50),'partial':len(jobs)>50}
+    limit=int(src.get('max_details',50))
+    return out,{'candidate_links':len(jobs),'considered':min(len(jobs),limit),'partial':len(jobs)>limit}
 
+def fetch_workable(src,role_pattern,senior_pattern,noneng_pattern,bay_match):
+    """Employer's public Workable widget plus full published job details."""
+    slug=src['slug']
+    board=get_json('https://apply.workable.com/api/v1/widget/accounts/'+slug)
+    postings=board.get('jobs')
+    if not isinstance(postings,list):raise ValueError('Workable widget missing jobs')
+    out=[]
+    for post in postings:
+        title=post.get('title','')
+        location=', '.join(str(post.get(k) or '') for k in ('city','state','country'))
+        if not (_eligible_workable_title(title,role_pattern,senior_pattern,noneng_pattern) and bay_match.search(location)):continue
+        ident=str(post.get('shortcode') or '')
+        if not ident:continue
+        detail=get_json('https://apply.workable.com/api/v2/accounts/'+slug+'/jobs/'+ident)
+        if detail.get('state')!='published' or detail.get('isInternal'):continue
+        desc=' '.join(label+': '+str(detail.get(k) or '') for k,label in [('description','Responsibilities'),('requirements','Required Qualifications'),('benefits','Benefits')])
+        pay=''
+        if detail.get('salary_currency_iso_code')=='USD' and detail.get('salary_frequency')=='year' and detail.get('salary_from') and detail.get('salary_to'):
+            pay=f"${detail['salary_from']:,}–${detail['salary_to']:,} base / year"
+        out.append({'external_id':ident,'url':f'https://apply.workable.com/{slug}/j/{ident}/','title':detail.get('title') or title,'location':location,'description':desc,'employment':'Full-time' if detail.get('type')=='full' else detail.get('type','Unspecified'),'posted':detail.get('published') or '', 'posted_source':'published','salary':pay})
+    return out,{'candidate_links':len(postings),'partial':False}
+
+def _eligible_workable_title(title,role,senior,noneng):
+    return bool(role.search(title) and not senior.search(title) and not noneng.search(title))
+
+
+def _amazon_posted_day(value):
+    # The public API can emit double spaces, e.g. "December  9, 2026".
+    # Normalize the exact official calendar date; relative labels stay unknown.
+    value=re.sub(r'\s+',' ',str(value or '')).strip()
+    try:return datetime.strptime(value,'%B %d, %Y').date().isoformat()
+    except ValueError:return ''
 
 def fetch_amazon(src,role,senior,noneng,bay):
     from urllib.parse import urlencode
@@ -143,7 +186,7 @@ def fetch_amazon(src,role,senior,noneng,bay):
                     if not role.search(title) or senior.search(title) or noneng.search(title) or not bay.search(loc):continue
                     path=j.get('job_path') or '/en/jobs/'+str(j['id']);match=re.search(r'/jobs/(\d+)',path);ident=match.group(1) if match else str(j['id'])
                     desc='Description '+j.get('description','')+' Basic Qualifications '+j.get('basic_qualifications','')+' Preferred Qualifications '+j.get('preferred_qualifications','')
-                    jobs[ident]={'external_id':ident,'title':title,'location':loc,'url':urljoin('https://www.amazon.jobs',path),'description':desc,'employment':'FullTime','posted':j.get('posted_date','')}
+                    jobs[ident]={'external_id':ident,'title':title,'location':loc,'url':urljoin('https://www.amazon.jobs',path),'description':desc,'employment':'FullTime','posted':_amazon_posted_day(j.get('posted_date','')),'posted_source':'posted_date'}
                 if offset+len(listings)>=page.get('hits',0) or not listings:break
     for j in jobs.values():
         if 'Cloud Hardware Development Engineer, AWS - Early Career' in j['title']:
