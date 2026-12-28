@@ -62,10 +62,18 @@ SEATTLE_CITIES = ["seattle", "bellevue", "redmond", "kirkland", "bothell", "wood
 SEATTLE_PATTERNS = [r"\b"+re.escape(city)+r"\b" for city in SEATTLE_CITIES]
 GREATER_SEATTLE = re.compile("|".join(SEATTLE_PATTERNS), re.IGNORECASE)
 TARGET_AREA = re.compile("|".join(BAY_AREA_PATTERNS + LA_PATTERNS + SEATTLE_PATTERNS), re.IGNORECASE)
+def apple_posted_day(value):
+    for fmt in ('%b %d, %Y', '%B %d, %Y'):
+        try:
+            return datetime.strptime(str(value).strip(), fmt).date().isoformat()
+        except ValueError:
+            pass
+    return value
+
 def _legacy_job_regions(location):
     regions=[]
     for segment in re.split(r";|\n|\s/\s",location or ""):
-        if re.search(r"\b(?:Ireland|Costa Rica|Missouri|MO|New Jersey|New York|Virginia|Texas|Ohio|Massachusetts|Oregon|OR|NJ|NY|VA|TX|OH|MA)\b",segment,re.I):continue
+        if re.search(r"\b(?:Canada|Toronto|Vancouver|Montreal|Ireland|Costa Rica|Missouri|MO|New Jersey|New York|Virginia|Texas|Ohio|Massachusetts|Oregon|OR|NJ|NY|VA|TX|OH|MA)\b",segment,re.I):continue
         if BAY_AREA.search(segment) and 'Bay Area' not in regions:regions.append('Bay Area')
         if GREATER_LA.search(segment) and 'LA' not in regions:regions.append('LA')
         if GREATER_SEATTLE.search(segment) and 'Seattle' not in regions:regions.append('Seattle')
@@ -88,7 +96,7 @@ def job_regions(location):
 
 # Avoid software-only robotics positions: titles need a physical/hardware hook.
 ROLE_PATTERN = re.compile(
-    r"\b(mechanical|mechatron(?:ic|ics)?|manufactur(?:ing|ability)|npi|"
+    r"\b(r&d engineer|development engineer|engineer,? (?:test|validation|quality|reliability|automation|equipment|process|integration|production|tooling)|verification engineer|sustaining engineer|build engineer|assembly engineer|packaging engineer|supplier quality|product industrialization|mechanical|mechatron(?:ic|ics)?|manufactur(?:ing|ability)|npi|"
     r"design engineer|product design engineer|product development engineer|thermal|tooling|"
     r"process engineer|production engineer|industrial engineer|equipment engineer|"
     r"hardware (?:design|test|development|integration|systems?)|"
@@ -392,6 +400,8 @@ def _fetch_source(src):
         items=getter(src,ROLE_PATTERN,SENIOR,NON_ENGINEERING,TARGET_AREA)
         rows=ScreenedJobs(len(items))
         for item in items:
+            if p == 'apple_api':
+                item = dict(item, posted=apple_posted_day(item.get('posted', '')))
             title=item['title'];description=plain(item.get('description',''))
             rec={'id':source_key(src)+':'+stable_external_id(src,item['url']),
                  'company':src['company'],'title':title,'category':role_family(title),
