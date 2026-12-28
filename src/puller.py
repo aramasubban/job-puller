@@ -96,7 +96,7 @@ def job_regions(location):
 
 # Avoid software-only robotics positions: titles need a physical/hardware hook.
 ROLE_PATTERN = re.compile(
-    r"\b(r&d engineer|development engineer|engineer,? (?:test|validation|quality|reliability|automation|equipment|process|integration|production|tooling)|verification engineer|sustaining engineer|build engineer|assembly engineer|packaging engineer|supplier quality|product industrialization|mechanical|mechatron(?:ic|ics)?|manufactur(?:ing|ability)|npi|"
+    r"\b(r&d engineer|(?:test|process|equipment|mechanical|hardware|manufacturing|product|tooling) development engineer|engineer,? (?:test|validation|quality|reliability|automation|equipment|process|integration|production|tooling)|verification engineer|sustaining engineer|build engineer|assembly engineer|packaging engineer|supplier quality|product industrialization|mechanical|mechatron(?:ic|ics)?|manufactur(?:ing|ability)|npi|"
     r"design engineer|product design engineer|product development engineer|thermal|tooling|"
     r"process engineer|production engineer|industrial engineer|equipment engineer|"
     r"hardware (?:design|test|development|integration|systems?)|"
