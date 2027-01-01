@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:47:19+00:00",
+  "generated_at": "2027-01-01T21:22:02+00:00",
   "sources_checked": [
     "apple_api:apple",
     "ashby:1x",
@@ -167,7 +167,7 @@
       "source": "greenhouse:atomicmachines",
       "company": "Atomic Machines",
       "state": "OK",
-      "matching": 1,
+      "matching": 0,
       "company_context": "",
       "careers_url": "https://job-boards.greenhouse.io/atomicmachines"
     },
@@ -199,7 +199,7 @@
       "source": "greenhouse:castelioncorporation",
       "company": "Castelion",
       "state": "OK",
-      "matching": 17,
+      "matching": 19,
       "company_context": "Torrance flight hardware, composites, manufacturing equipment and hardware testing. Review posting-specific export/clearance requirements separately.",
       "careers_url": "https://job-boards.greenhouse.io/castelioncorporation"
     },
@@ -547,7 +547,7 @@
       "source": "greenhouse:spacex",
       "company": "SpaceX",
       "state": "OK",
-      "matching": 63,
+      "matching": 65,
       "company_context": "Rocket and spacecraft design, tooling, manufacturing equipment and test; Hawthorne. Review posting-specific export/clearance requirements separately.",
       "careers_url": "https://job-boards.greenhouse.io/spacex"
     },
@@ -670,7 +670,6 @@
     "ashby:gradientrobotics:79c1cbc9-a8ca-4cad-9803-bdfdbb6af9b5",
     "ashby:hadrian-automation:1e44ac25-3b60-44a2-bf72-5d6cbf40b77d",
     "ashby:hadrian-automation:5ed160a1-e44c-4750-ade0-4c6186b8cd4d",
-    "ashby:hadrian-automation:620632cd-94f6-4cb5-8dea-3c62de1f20f7",
     "ashby:hadrian-automation:81a426cb-558c-4ad9-a702-36d866bd2afc",
     "ashby:hadrian-automation:8903200e-c730-4b0c-b1ce-2e6ba6be5191",
     "ashby:hadrian-automation:89444d44-ed57-4bed-8c3c-eacc78050adc",
@@ -765,6 +764,7 @@
     "greenhouse:castelioncorporation:4411974009",
     "greenhouse:castelioncorporation:4459680009",
     "greenhouse:castelioncorporation:4485414009",
+    "greenhouse:castelioncorporation:4573662009",
     "greenhouse:doordashusa:8433824",
     "greenhouse:epirus:5633523004",
     "greenhouse:epirus:5633561004",
@@ -924,7 +924,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:262f9af1-db00-4a21-8adb-a40206027cbc",
@@ -956,7 +956,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:0eb854f8-97f7-43a0-8818-f138178586f8",
@@ -988,7 +988,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:3398e992-b02a-4d39-aabe-f4ac2bb6591d",
@@ -1020,7 +1020,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:6da18018-3cce-4c5d-9892-d1c1b3b56374",
@@ -1052,7 +1052,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:ad316a76-6d96-40fb-8b3f-47a44aada5c2",
@@ -1084,7 +1084,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:d809e53f-1687-4fa3-9b43-f5afddd64ff3",
@@ -1116,7 +1116,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:1fc6f14f-2ecc-4ceb-a988-5d5f7ca041d1",
@@ -1148,7 +1148,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:73739950-4a8b-49b5-9f9f-3ccc17882098",
@@ -1180,7 +1180,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:1932c050-c00f-434a-85a4-3076ec613ac4",
@@ -1212,7 +1212,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:1x:fe350cca-d648-4c64-a054-be804bcd1729",
@@ -1244,7 +1244,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:american-turbines:a0292f18-bb53-47cd-b97f-389fea5c0936",
@@ -1276,7 +1276,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:american-turbines:5461d41a-41a0-4cf9-bc4b-1e3285473784",
@@ -1308,7 +1308,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5258587007",
@@ -1338,7 +1338,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5327668007",
@@ -1370,7 +1370,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5234512007",
@@ -1402,7 +1402,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5200146007",
@@ -1434,7 +1434,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5308852007",
@@ -1466,7 +1466,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5308829007",
@@ -1498,7 +1498,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5116367007",
@@ -1530,7 +1530,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5334944007",
@@ -1562,7 +1562,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5334934007",
@@ -1594,7 +1594,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5334905007",
@@ -1626,7 +1626,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5225761007",
@@ -1658,7 +1658,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5334883007",
@@ -1690,7 +1690,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5254383007",
@@ -1722,7 +1722,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5318485007",
@@ -1754,7 +1754,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5232438007",
@@ -1786,7 +1786,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5209455007",
@@ -1818,7 +1818,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5249368007",
@@ -1850,7 +1850,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5318908007",
@@ -1882,7 +1882,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5293515007",
@@ -1914,7 +1914,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5122121007",
@@ -1946,7 +1946,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5225973007",
@@ -1978,7 +1978,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5318932007",
@@ -2010,7 +2010,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5324370007",
@@ -2042,7 +2042,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5112611007",
@@ -2074,7 +2074,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5280991007",
@@ -2106,7 +2106,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5308840007",
@@ -2138,7 +2138,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5308811007",
@@ -2170,7 +2170,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5136367007",
@@ -2202,7 +2202,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5318476007",
@@ -2234,7 +2234,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5316172007",
@@ -2267,7 +2267,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5311809007",
@@ -2299,7 +2299,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5220660007",
@@ -2331,7 +2331,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5234527007",
@@ -2363,7 +2363,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5218901007",
@@ -2395,7 +2395,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5219476007",
@@ -2427,7 +2427,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:5249772007",
@@ -2459,7 +2459,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:andurilindustries:4905442007",
@@ -2491,7 +2491,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "official_html:antora:mechanical-engineer-plant-process-systems",
@@ -2523,7 +2523,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "official_html:antora:r-d-test-engineer",
@@ -2555,7 +2555,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:5281310b-4e3f-4f27-97d3-613fc0797b20",
@@ -2587,7 +2587,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:d1d13abe-56c4-4af6-8075-cb8af82755a8",
@@ -2619,7 +2619,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:b1ab3edb-d296-40ec-a54a-3f6c605617a7",
@@ -2651,7 +2651,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:3a3f2f4b-300d-4010-a13e-efe12e54e14b",
@@ -2683,7 +2683,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:ff4db0b0-df14-4e5a-8072-d5fe65f9075d",
@@ -2715,7 +2715,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:4bf80c92-c4bf-46bd-bafd-40c5b6ef3f57",
@@ -2747,7 +2747,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:54379e73-c9f1-4c2c-9cdb-0721d4ac6fd9",
@@ -2779,7 +2779,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:367a070f-f712-4a0b-986a-da2fa6f3c8b3",
@@ -2811,7 +2811,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:apex-technology-inc:26d3a331-d989-4b47-bf59-6bae7552bf61",
@@ -2843,7 +2843,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "apple_api:apple:200696100",
@@ -2875,7 +2875,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:astranis:4705260006",
@@ -2907,7 +2907,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:astranis:4728059006",
@@ -2939,7 +2939,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:astranis:4350927006",
@@ -2971,7 +2971,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:astranis:4728675006",
@@ -3003,7 +3003,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:astranis:4737314006",
@@ -3035,7 +3035,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:astranis:4298100006",
@@ -3067,7 +3067,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:astranis:4349267006",
@@ -3099,7 +3099,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:astranis:4373868006",
@@ -3131,39 +3131,37 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
-      "id": "greenhouse:atomicmachines:4437065009",
-      "company": "Atomic Machines",
-      "title": "Manufacturing Engineer",
+      "id": "greenhouse:castelioncorporation:4573632009",
+      "company": "Castelion",
+      "title": "Associate Supplier Quality Engineer",
       "category": "Manufacturing / NPI",
-      "location": "Emeryville, California",
+      "location": "Torrance, CA",
       "workstyle": "Unknown",
       "employment": "Unspecified",
-      "experience_fit": "0–3 years specified",
-      "salary": "$150,000 — $180,000 USD",
-      "posted": "2026-12-23T16:09:33-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/atomicmachines/jobs/4437065009",
-      "source_url": "https://job-boards.greenhouse.io/atomicmachines/jobs/4437065009",
-      "source": "greenhouse:atomicmachines",
-      "salary_min": 150000,
-      "salary_max": 180000,
-      "salary_fit": "Target met",
-      "fit_score": 64,
-      "match_reasons": "Review / stretch | Matches: mechanical CAD/design, equipment/fixtures, fabrication/DFM | Gaps: 3+ years: stretch beyond new-grad experience",
+      "experience_fit": "New grad / early career",
+      "salary": "Not disclosed",
+      "posted": "2026-12-31T19:41:20-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4573632009",
+      "source_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4573632009",
+      "source": "greenhouse:castelioncorporation",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_fit": "Undisclosed — review",
+      "fit_score": 50,
+      "match_reasons": "Review / stretch | Matches: analysis/tolerances, process/reliability testing | Check: May 2027 start availability",
       "match_version": "me-v2",
       "match_tier": "Review / stretch",
-      "match_gaps": [
-        "3+ years: stretch beyond new-grad experience"
-      ],
+      "match_gaps": [],
       "shortlist_eligible": false,
-      "company_context": "",
-      "careers_url": "https://job-boards.greenhouse.io/atomicmachines",
+      "company_context": "Torrance flight hardware, composites, manufacturing equipment and hardware testing. Review posting-specific export/clearance requirements separately.",
+      "careers_url": "https://job-boards.greenhouse.io/castelioncorporation",
       "regions": [
-        "Bay Area"
+        "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4418907009",
@@ -3196,7 +3194,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4386029009",
@@ -3228,7 +3226,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4386034009",
@@ -3260,7 +3258,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4471248009",
@@ -3292,7 +3290,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4411308009",
@@ -3324,7 +3322,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4557418009",
@@ -3356,7 +3354,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4413940009",
@@ -3388,7 +3386,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4452630009",
@@ -3420,7 +3418,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4465980009",
@@ -3452,7 +3450,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4416897009",
@@ -3485,7 +3483,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4390012009",
@@ -3517,7 +3515,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4395000009",
@@ -3549,7 +3547,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4421104009",
@@ -3581,7 +3579,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4393756009",
@@ -3613,7 +3611,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4413853009",
@@ -3645,7 +3643,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4386136009",
@@ -3677,7 +3675,39 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
+    },
+    {
+      "id": "greenhouse:castelioncorporation:4573155009",
+      "company": "Castelion",
+      "title": "Packaging Design Engineer",
+      "category": "Mechanical / hardware design",
+      "location": "Torrance, CA",
+      "workstyle": "Unknown",
+      "employment": "Unspecified",
+      "experience_fit": "0–3 years specified",
+      "salary": "Not disclosed",
+      "posted": "2026-12-30T20:01:57-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4573155009",
+      "source_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4573155009",
+      "source": "greenhouse:castelioncorporation",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_fit": "Undisclosed — review",
+      "fit_score": 64,
+      "match_reasons": "Review / stretch | Matches: mechanical CAD/design, analysis/tolerances, equipment/fixtures | Gaps: 3+ years: stretch beyond new-grad experience",
+      "match_version": "me-v2",
+      "match_tier": "Review / stretch",
+      "match_gaps": [
+        "3+ years: stretch beyond new-grad experience"
+      ],
+      "shortlist_eligible": false,
+      "company_context": "Torrance flight hardware, composites, manufacturing equipment and hardware testing. Review posting-specific export/clearance requirements separately.",
+      "careers_url": "https://job-boards.greenhouse.io/castelioncorporation",
+      "regions": [
+        "LA"
+      ],
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:castelioncorporation:4557462009",
@@ -3709,7 +3739,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:coram-ai:3dbdcba0-0d78-4e98-b62a-126572a4f01d",
@@ -3741,7 +3771,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:dexmate:a778a888-08ae-40f2-97bb-3fd9378ac408",
@@ -3773,7 +3803,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:dexmate:e6cb3330-bb25-4bd5-abaa-89be219b3815",
@@ -3805,7 +3835,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:doordashusa:8269219",
@@ -3816,14 +3846,14 @@
       "workstyle": "Unknown",
       "employment": "Unspecified",
       "experience_fit": "Experience not stated — review",
-      "salary": "$139,400 — $205,000 USD",
-      "posted": "2026-12-16T08:19:30-05:00",
+      "salary": "$153,000 — $225,000 USD",
+      "posted": "2026-12-31T06:51:13-05:00",
       "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8269219",
       "source_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8269219",
       "source": "greenhouse:doordashusa",
-      "salary_min": 139400,
-      "salary_max": 205000,
-      "salary_fit": "Range reaches $140k",
+      "salary_min": 153000,
+      "salary_max": 225000,
+      "salary_fit": "Target met",
       "fit_score": 79,
       "match_reasons": "Good ME fit | Matches: mechanical CAD/design, analysis/tolerances, equipment/fixtures | Gaps: Experience/start date not confirmed",
       "match_version": "me-v2",
@@ -3837,7 +3867,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:figureai:4375064006",
@@ -3869,7 +3899,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:figureai:4410831006",
@@ -3901,7 +3931,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:figureai:4596418006",
@@ -3933,7 +3963,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:foundry-robotics:f4a52fae-cf78-4294-a4be-e70ef6099542",
@@ -3965,7 +3995,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:gritt:ed459ec7-84ba-415c-9c44-5be778a7c6b0",
@@ -3997,7 +4027,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:gritt:5a834deb-09aa-406c-8c8d-c5d7cc6818ad",
@@ -4029,7 +4059,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:19e3a4fe-5e6a-4fbd-bc02-42f226928907",
@@ -4061,7 +4091,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:f6a3e3da-6785-4f1e-a06a-8e84de8a4582",
@@ -4094,7 +4124,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:7971f41e-f536-43d6-83ce-73337cae009f",
@@ -4127,7 +4157,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:0e364752-1876-4c2c-84e4-f0f2fc738755",
@@ -4160,7 +4190,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:71c9bcfa-291b-4431-b754-1e439abf99b1",
@@ -4192,7 +4222,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:7c7c32d5-809f-4459-a998-b5a02bc5b064",
@@ -4225,7 +4255,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:4c478d59-08db-4226-9b92-06609d5564a4",
@@ -4258,7 +4288,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:5a3ffe52-83e8-454a-a8e7-7b6a21842743",
@@ -4290,7 +4320,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:a15a7eb7-1b0f-4b61-93db-fbfa22430efb",
@@ -4323,7 +4353,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:536321d0-70cd-4ffb-af14-6b552ab52bbb",
@@ -4356,7 +4386,7 @@
         "LA",
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:hadrian-automation:7b1d500c-3c2e-48b3-9974-917a96b65e32",
@@ -4388,7 +4418,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:icarus:5475970008",
@@ -4420,7 +4450,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:icarus:5102826008",
@@ -4452,7 +4482,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5224259008",
@@ -4484,7 +4514,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5038677008",
@@ -4516,7 +4546,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5430836008",
@@ -4548,7 +4578,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5478655008",
@@ -4580,7 +4610,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5400313008",
@@ -4612,7 +4642,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5512228008",
@@ -4644,7 +4674,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5424245008",
@@ -4676,7 +4706,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5433722008",
@@ -4708,7 +4738,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5020121008",
@@ -4740,7 +4770,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5479317008",
@@ -4772,7 +4802,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5020126008",
@@ -4804,7 +4834,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5204344008",
@@ -4836,7 +4866,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5466539008",
@@ -4868,7 +4898,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5478486008",
@@ -4900,7 +4930,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:k2spacecorporation:5031528008",
@@ -4932,7 +4962,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4393124009",
@@ -4964,7 +4994,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4392123009",
@@ -4996,7 +5026,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4387970009",
@@ -5026,7 +5056,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4437002009",
@@ -5058,7 +5088,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4455005009",
@@ -5091,7 +5121,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4455036009",
@@ -5123,7 +5153,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4454978009",
@@ -5155,7 +5185,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4390072009",
@@ -5187,7 +5217,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:machindustries:4402256009",
@@ -5219,7 +5249,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:maticrobots:bfb0df27-bb17-46a1-919c-afd8c3d09a7d",
@@ -5251,7 +5281,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:maticrobots:1858e85e-c3be-4d05-9a43-083a84ba3255",
@@ -5283,7 +5313,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:maticrobots:76c07009-73b5-43e3-affb-d4fc20b9fe49",
@@ -5315,7 +5345,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:nerostechnologies:5138283007",
@@ -5347,7 +5377,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:nerostechnologies:5226810007",
@@ -5379,7 +5409,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:nerostechnologies:5258985007",
@@ -5411,7 +5441,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:nerostechnologies:5278244007",
@@ -5443,7 +5473,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "workday:nvidia:Thermal-Design-Engineer_JR2029574",
@@ -5508,7 +5538,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:openai:495e46c2-a621-46a8-b343-392c8e64bbf4",
@@ -5540,7 +5570,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:openai:a8a421d1-c9bb-4e37-8418-4e4d6b2ba29d",
@@ -5573,7 +5603,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:openai:2b87bb06-ba33-4cab-b950-0df12ca85dcf",
@@ -5605,7 +5635,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:openai:88e65467-7e19-4164-a1de-1d49d3f2dd52",
@@ -5637,7 +5667,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:openai:0cbc1196-37ee-4c41-b02b-12653309a8f7",
@@ -5669,7 +5699,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:openai:8a86b02b-6063-4124-863f-7e41e9849e22",
@@ -5701,7 +5731,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:pacificfusion:4385912009",
@@ -5733,7 +5763,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:radiant-industries:9a8c81a5-1a5d-47bf-8112-6dfdf30a7814",
@@ -5765,7 +5795,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:radiant-industries:7c03b63f-6eea-4452-8141-ea5a10be7fda",
@@ -5797,7 +5827,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:radiant-industries:556077a3-b938-4e18-a83e-436c6525f062",
@@ -5829,7 +5859,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:radiant-industries:75159ba3-fa50-448f-92ea-54c260d44200",
@@ -5861,7 +5891,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:radiant-industries:973dc667-7bd2-468a-a162-35732363a3b7",
@@ -5893,7 +5923,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8615771002",
@@ -5925,7 +5955,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8994215002",
@@ -5957,7 +5987,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8918048002",
@@ -5989,7 +6019,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8697118002",
@@ -6021,7 +6051,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8205991002",
@@ -6053,7 +6083,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8914636002",
@@ -6085,7 +6115,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8862051002",
@@ -6117,7 +6147,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8952101002",
@@ -6149,7 +6179,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8892579002",
@@ -6181,7 +6211,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8787370002",
@@ -6213,7 +6243,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8770685002",
@@ -6245,7 +6275,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8716864002",
@@ -6277,7 +6307,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8638781002",
@@ -6309,7 +6339,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8694528002",
@@ -6341,7 +6371,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8948123002",
@@ -6373,7 +6403,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8937117002",
@@ -6405,7 +6435,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8934084002",
@@ -6437,7 +6467,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:relativity:8943519002",
@@ -6469,7 +6499,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:rocketlab:8037710003",
@@ -6501,7 +6531,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:skydio:31884513-c028-4ea2-ad65-d3f948a32afa",
@@ -6533,7 +6563,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:skydio:ba62805c-ebe7-4b99-85af-f58c807b4dd1",
@@ -6565,7 +6595,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:skydio:97f41217-653b-4a2c-bc91-86c76ecf85e3",
@@ -6597,7 +6627,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8816517002",
@@ -6629,7 +6659,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8982307002",
@@ -6661,7 +6691,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8784827002",
@@ -6693,7 +6723,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8784191002",
@@ -6726,7 +6756,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8738577002",
@@ -6758,7 +6788,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8987492002",
@@ -6790,7 +6820,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8639275002",
@@ -6822,7 +6852,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8842018002",
@@ -6854,7 +6884,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8682164002",
@@ -6886,7 +6916,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8996123002",
@@ -6918,7 +6948,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8904042002",
@@ -6950,7 +6980,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8696659002",
@@ -6982,7 +7012,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8635886002",
@@ -7014,7 +7044,39 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
+    },
+    {
+      "id": "greenhouse:spacex:9003873002",
+      "company": "SpaceX",
+      "title": "Integration & Test Engineer (Composites Test)",
+      "category": "Hardware test / reliability",
+      "location": "Hawthorne, CA",
+      "workstyle": "Unknown",
+      "employment": "Unspecified",
+      "experience_fit": "0–3 years specified",
+      "salary": "$125,000–$160,000 base / year",
+      "posted": "2026-12-31T14:18:04-05:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002",
+      "source_url": "https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002",
+      "source": "greenhouse:spacex",
+      "salary_min": 125000,
+      "salary_max": 160000,
+      "salary_fit": "Range reaches $140k",
+      "fit_score": 73,
+      "match_reasons": "Review / stretch | Matches: analysis/tolerances, mechanisms/assemblies, fabrication/DFM | Gaps: Confirm internships satisfy experience minimum",
+      "match_version": "me-v2",
+      "match_tier": "Review / stretch",
+      "match_gaps": [
+        "Confirm internships satisfy experience minimum"
+      ],
+      "shortlist_eligible": true,
+      "company_context": "Rocket and spacecraft design, tooling, manufacturing equipment and test; Hawthorne. Review posting-specific export/clearance requirements separately.",
+      "careers_url": "https://job-boards.greenhouse.io/spacex",
+      "regions": [
+        "LA"
+      ],
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8974629002",
@@ -7046,7 +7108,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8950837002",
@@ -7078,7 +7140,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8817807002",
@@ -7110,7 +7172,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8601813002",
@@ -7142,7 +7204,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8742759002",
@@ -7174,7 +7236,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8927499002",
@@ -7206,7 +7268,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8896018002",
@@ -7238,7 +7300,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8876413002",
@@ -7270,7 +7332,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8970666002",
@@ -7302,7 +7364,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8803023002",
@@ -7334,7 +7396,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8849297002",
@@ -7366,7 +7428,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8939418002",
@@ -7398,7 +7460,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8815104002",
@@ -7430,7 +7492,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8748535002",
@@ -7462,7 +7524,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8974933002",
@@ -7494,7 +7556,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8974934002",
@@ -7526,7 +7588,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8681151002",
@@ -7558,7 +7620,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8920445002",
@@ -7590,7 +7652,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8952403002",
@@ -7622,7 +7684,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8950291002",
@@ -7654,7 +7716,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8649465002",
@@ -7686,7 +7748,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8900388002",
@@ -7718,7 +7780,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8727087002",
@@ -7750,7 +7812,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8661010002",
@@ -7782,7 +7844,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8604710002",
@@ -7814,7 +7876,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8607193002",
@@ -7846,7 +7908,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8569011002",
@@ -7878,7 +7940,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8752547002",
@@ -7908,7 +7970,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8766964002",
@@ -7938,7 +8000,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8811663002",
@@ -7970,7 +8032,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8703535002",
@@ -8002,7 +8064,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8904025002",
@@ -8034,7 +8096,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8632389002",
@@ -8066,7 +8128,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8654572002",
@@ -8098,7 +8160,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8895875002",
@@ -8130,7 +8192,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8817976002",
@@ -8162,7 +8224,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8766418002",
@@ -8194,7 +8256,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8933926002",
@@ -8226,7 +8288,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8959423002",
@@ -8258,7 +8320,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8948664002",
@@ -8290,7 +8352,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8900987002",
@@ -8322,7 +8384,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8928854002",
@@ -8354,7 +8416,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8652841002",
@@ -8386,7 +8448,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8946484002",
@@ -8418,7 +8480,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8646249002",
@@ -8450,7 +8512,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8871031002",
@@ -8482,7 +8544,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8687744002",
@@ -8514,7 +8576,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8644018002",
@@ -8546,7 +8608,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8990987002",
@@ -8578,7 +8640,39 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
+    },
+    {
+      "id": "greenhouse:spacex:8918376002",
+      "company": "SpaceX",
+      "title": "Tooling Engineer, Starship Components (Materials Engineering)",
+      "category": "Manufacturing / NPI",
+      "location": "Hawthorne, CA",
+      "workstyle": "Unknown",
+      "employment": "Unspecified",
+      "experience_fit": "0–3 years specified",
+      "salary": "$115,000–$160,000 base / year",
+      "posted": "2026-12-31T13:56:31-05:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8918376002?gh_jid=8918376002",
+      "source_url": "https://boards.greenhouse.io/spacex/jobs/8918376002?gh_jid=8918376002",
+      "source": "greenhouse:spacex",
+      "salary_min": 115000,
+      "salary_max": 160000,
+      "salary_fit": "Range reaches $140k",
+      "fit_score": 92,
+      "match_reasons": "Strong ME fit | Matches: mechanical CAD/design, analysis/tolerances, equipment/fixtures | Gaps: Confirm internships satisfy experience minimum",
+      "match_version": "me-v2",
+      "match_tier": "Strong ME fit",
+      "match_gaps": [
+        "Confirm internships satisfy experience minimum"
+      ],
+      "shortlist_eligible": true,
+      "company_context": "Rocket and spacecraft design, tooling, manufacturing equipment and test; Hawthorne. Review posting-specific export/clearance requirements separately.",
+      "careers_url": "https://job-boards.greenhouse.io/spacex",
+      "regions": [
+        "LA"
+      ],
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:spacex:8984296002",
@@ -8610,7 +8704,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:specter:dab4adfc-971b-4f8e-b0c8-f36ed9df75f9",
@@ -8642,7 +8736,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:specter:5cd498d6-9f71-474f-a0c7-964ed4d24282",
@@ -8674,7 +8768,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:trueanomalyinc:5104217007",
@@ -8704,7 +8798,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:trueanomalyinc:5104245007",
@@ -8736,7 +8830,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8016297003",
@@ -8768,7 +8862,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8010110003",
@@ -8800,7 +8894,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8043396003",
@@ -8832,7 +8926,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8043387003",
@@ -8864,7 +8958,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8010106003",
@@ -8896,7 +8990,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:7989663003",
@@ -8928,7 +9022,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8197068003",
@@ -8960,7 +9054,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8199325003",
@@ -8992,7 +9086,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8017264003",
@@ -9024,7 +9118,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vardaspace:8012030003",
@@ -9056,7 +9150,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4585081006",
@@ -9088,7 +9182,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4709836006",
@@ -9120,7 +9214,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4694236006",
@@ -9152,7 +9246,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4735509006",
@@ -9184,7 +9278,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4705109006",
@@ -9216,7 +9310,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4729654006",
@@ -9248,7 +9342,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4621291006",
@@ -9280,7 +9374,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4712934006",
@@ -9312,7 +9406,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4727476006",
@@ -9344,7 +9438,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:vast:4703949006",
@@ -9376,7 +9470,7 @@
       "regions": [
         "LA"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:westmag:1eadb4b5-9b25-4f17-b115-73c5341e3745",
@@ -9408,7 +9502,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "ashby:westmag:64a93fb9-ce73-4fe1-8936-52ee259be5fe",
@@ -9440,7 +9534,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7811811003",
@@ -9472,7 +9566,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7986086003",
@@ -9504,7 +9598,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7868268003",
@@ -9536,7 +9630,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7808622003",
@@ -9568,7 +9662,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7868241003",
@@ -9598,7 +9692,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7849130003",
@@ -9630,7 +9724,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:8209557003",
@@ -9660,7 +9754,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7849112003",
@@ -9692,7 +9786,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "greenhouse:flyzipline:7810502003",
@@ -9724,7 +9818,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "lever:zoox:d53c9355-98ca-4d28-a769-cd54e85ff025",
@@ -9756,7 +9850,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     },
     {
       "id": "lever:zoox:e6a4bbe1-20ab-4f1f-af07-f06fabedeabd",
@@ -9788,7 +9882,7 @@
       "regions": [
         "Bay Area"
       ],
-      "last_seen": "2026-12-30T23:47:19+00:00"
+      "last_seen": "2027-01-01T21:22:02+00:00"
     }
   ]
 }
